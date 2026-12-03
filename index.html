@@ -3,32 +3,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="按品牌、年份和地区浏览男装秀场、品牌广告和 Lookbook，并用 GitHub Gist 同步收藏。">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob:; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'none'; form-action 'none'">
-  <title>男装搭配目录</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="按品牌、年份、季节和形式浏览男装秀场、Lookbook 与品牌广告，并收藏喜欢的搭配。">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: https://cdn.visie.io https://eletom.com https://glltn.com https://i2.chinanews.com.cn https://images.squarespace-cdn.com https://jtdapperfashionweek.com https://static1.squarespace.com https://theimpression.com https://universalworks.com https://us.nanamica.com https://www.1913group.com https://www.drakes.com https://www.highsnobiety.com https://x0.ifengimg.com; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>四季男装搭配图集</title>
+  <link rel="stylesheet" href="style.css?v=2">
   <script defer src="catalog.js"></script>
+  <script defer src="public-photos.js"></script>
   <script defer src="favorites.js"></script>
-  <script defer src="app.js"></script>
+  <script defer src="app.js?v=2"></script>
 </head>
 <body>
-  <header class="topbar wrap">
-    <a class="brand" href="#catalogue">男装搭配目录</a>
-    <button id="open-sync" type="button" class="subtle">Gist 收藏同步</button>
+  <header class="masthead">
+    <div class="topbar wrap">
+      <a class="brand" href="#catalogue">穿搭参考</a>
+      <button id="open-sync" type="button" class="subtle">Gist 收藏同步</button>
+    </div>
   </header>
   <main class="wrap">
     <section class="intro" aria-labelledby="page-title">
-      <div>
+      <div class="intro-text">
         <p id="intro-stats" class="intro-meta"></p>
-        <h1 id="page-title">男装搭配目录</h1>
-        <p>从时装周、Lookbook 和品牌广告找到整套搭配与服装细节。</p>
+        <h1 id="page-title">四季男装<br>搭配图集</h1>
+        <p id="intro-brands"></p>
       </div>
-      <button id="see-china" type="button" class="outline-light">浏览国内时装周</button>
+      <div class="hero-photos" id="hero-photos"></div>
     </section>
     <section id="catalogue" aria-labelledby="catalogue-title">
       <div class="toolbar">
         <div>
-          <h2 id="catalogue-title">浏览系列</h2>
+          <h2 id="catalogue-title">浏览照片</h2>
           <p id="result" class="muted" role="status"></p>
         </div>
         <div class="archive-control">
@@ -36,24 +39,40 @@
           <p id="archive-status" class="muted" role="status"></p>
         </div>
       </div>
-      <div class="filters" aria-label="筛选系列">
-        <label class="search">搜索<input id="search" type="search" placeholder="品牌、系列或城市"></label>
-        <label>地区<select id="region"><option value="">全部地区</option><option value="china">国内发布</option><option value="other">其他发布</option></select></label>
+      <div class="filters" aria-label="筛选照片">
+        <label>品牌<select id="brand"><option value="">全部品牌</option></select></label>
         <label>年份<select id="year"><option value="">全部年份</option></select></label>
         <label>季节<select id="season"><option value="">全部季节</option><option value="SS">春夏</option><option value="FW">秋冬</option></select></label>
         <label>形式<select id="format"><option value="">全部形式</option></select></label>
         <label class="check"><input id="only-favorites" type="checkbox">只看收藏</label>
+        <button id="clear" type="button" class="secondary" hidden>清除筛选</button>
       </div>
       <p id="storage-status" class="muted" role="status" hidden>浏览器无法保存本地收藏。当前页面仍可浏览与导出。</p>
-      <div id="series" class="series-grid"></div>
-      <noscript><p>启用 JavaScript 后即可使用筛选和收藏。</p></noscript>
+      <div id="series" class="collections"></div>
+      <noscript><p class="empty">启用 JavaScript 后即可使用筛选和收藏。</p></noscript>
     </section>
   </main>
-  <dialog id="photos-dialog" aria-labelledby="photo-title" class="photo-dialog">
-    <header class="dialog-header">
-      <h2 id="photo-title"></h2><button data-close="photos-dialog" class="secondary" type="button" autofocus>关闭</button>
-    </header>
-    <div id="photos" class="photos-grid"></div>
+  <dialog id="photos-dialog" aria-labelledby="photo-title" class="viewer">
+    <div class="viewer-panel">
+      <header class="viewer-head">
+        <h2 id="photo-title"></h2>
+        <div class="viewer-actions">
+          <button id="viewer-favorite" class="subtle" type="button" aria-pressed="false">♡ 收藏</button>
+          <button data-close="photos-dialog" class="secondary" type="button" autofocus>关闭</button>
+        </div>
+      </header>
+      <figure class="viewer-photo"><img id="large-photo" alt=""></figure>
+      <div class="viewer-nav">
+        <div class="viewer-links">
+          <a id="photo-original" target="_blank" rel="noopener noreferrer">打开图片</a>
+          <a id="photo-source" target="_blank" rel="noopener noreferrer">照片来源</a>
+        </div>
+        <div class="viewer-actions">
+          <button id="prev" class="secondary" type="button">上一张</button>
+          <button id="next" class="secondary" type="button">下一张</button>
+        </div>
+      </div>
+    </div>
   </dialog>
   <dialog id="sync-dialog" aria-labelledby="sync-title">
     <header class="dialog-header">
