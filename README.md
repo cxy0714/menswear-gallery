@@ -16,7 +16,9 @@
 
 ## 公开收藏快照
 
-图集页头的「收藏快照」展示维护者的收藏，每月更新。可直接翻看照片、按品牌筛选，或打开系列来源。
+图集页头的「收藏快照」展示维护者的收藏。可直接翻看照片、按品牌筛选，或打开系列来源。
+
+GitHub Actions 每月 1 日北京时间 09:15 更新快照并发布到 GitHub Pages。工作流从仓库的 `MENSWEAR_SNAPSHOT_GIST_ID` secret 读取未公开列出的 Gist 地址标识。[查看工作流](https://github.com/cxy0714/menswear-gallery/actions/workflows/pages.yml)
 
 维护者可以用 `python scripts/publish_favorite_snapshot.py` 生成 `favorites-snapshot.js`。加上 `--publish` 会通过已登录的 GitHub CLI 更新仓库里的快照文件。
 
