@@ -1,6 +1,9 @@
 (() => {
   const catalogue = window.MENSWEAR_CATALOG;
   const { covers, galleries } = window.MENSWEAR_PUBLIC_PHOTOS;
+  const isSnapshot = new URLSearchParams(location.search).get('view') === 'favorites';
+  const snapshot = window.MENSWEAR_PUBLIC_FAVORITES;
+  const snapshotFavorites = new Set(snapshot?.favorites ?? []);
   const store = new FavoriteStore();
   const element = (id) => document.getElementById(id);
   const formats = { Runway: '秀场', Lookbook: 'Lookbook', Campaign: '品牌广告', Presentation: '静态发布' };
@@ -16,6 +19,7 @@
   const favoriteButtons = new Map();
   let visible = [];
   let visibleSeries = 0;
+  let unavailablePhotos = 0;
   let active = 0;
   let favoriteRevision = 0;
   let renderAfterViewing = false;
@@ -48,6 +52,23 @@
   }
   element('intro-stats').textContent = `${years.at(-1)}–${years[0]}`;
   element('intro-brands').textContent = `Ralph Lauren · Zegna · STAFFONLY 等 ${brands.length} 个品牌`;
+  if (isSnapshot) {
+    document.body.classList.add('snapshot-view');
+    document.title = '收藏快照 · 四季男装搭配图集';
+    element('catalogue-title').textContent = '收藏快照';
+    element('intro').hidden = true;
+    element('open-sync').hidden = true;
+    element('private-favorites-filter').hidden = true;
+    viewerFavorite.hidden = true;
+    const summary = element('snapshot-summary');
+    summary.hidden = false;
+    summary.textContent = snapshot
+      ? `截至 ${snapshot.asOf} · ${snapshotFavorites.size} 项收藏 · 每月更新`
+      : '收藏快照暂不可用。';
+    const snapshotLink = element('snapshot-link');
+    snapshotLink.href = './';
+    snapshotLink.textContent = '全部图集';
+  }
 
   function tag(name, text, className) {
     const node = document.createElement(name);
@@ -95,15 +116,21 @@
     return node;
   }
 
-  for (const [name, period, number] of [['Ralph Lauren', 'FW2026', 12], ['Zegna', 'FW2026', 5]]) {
-    const series = seriesList.find((item) => item.brand === name && item.season === period && item.format === 'Runway');
-    const photos = groups.get(series?.id)?.filter((photo) => photo.url) ?? [];
-    const photo = photos.find((item) => item.number === number) ?? photos[0];
-    if (photo) element('hero-photos').append(image(photo, 'eager'));
+  if (!isSnapshot) {
+    for (const [name, period, number] of [['Ralph Lauren', 'FW2026', 12], ['Zegna', 'FW2026', 5]]) {
+      const series = seriesList.find((item) => item.brand === name && item.season === period && item.format === 'Runway');
+      const photos = groups.get(series?.id)?.filter((photo) => photo.url) ?? [];
+      const photo = photos.find((item) => item.number === number) ?? photos[0];
+      if (photo) element('hero-photos').append(image(photo, 'eager'));
+    }
   }
 
   function updateCount() {
-    element('result').textContent = `${visibleSeries} 个系列 · ${visible.length} 张照片 · ${store.count} 项收藏`;
+    const viewCount = `${visibleSeries} 个系列 · ${visible.length} 张${isSnapshot ? '可看' : ''}照片`;
+    const detail = isSnapshot
+      ? (unavailablePhotos ? ` · ${unavailablePhotos} 项可查看系列来源` : '')
+      : ` · ${store.count} 项收藏`;
+    element('result').textContent = viewCount + detail;
   }
 
   function refreshFavorite(node, id, showLabel = false) {
@@ -151,7 +178,7 @@
     const source = element('photo-source');
     source.hidden = !photo.source;
     if (photo.source) source.href = photo.source;
-    refreshFavorite(viewerFavorite, photo.id, true);
+    if (!isSnapshot) refreshFavorite(viewerFavorite, photo.id, true);
     element('prev').disabled = index === 0;
     element('next').disabled = index === visible.length - 1;
   }
@@ -166,7 +193,8 @@
     }, 'look');
     look.setAttribute('aria-label', `放大 ${description(photo)}`);
     look.append(image(photo), label);
-    frame.append(look, favoriteButton(photo.id, description(photo)));
+    frame.append(look);
+    if (!isSnapshot) frame.append(favoriteButton(photo.id, description(photo)));
     return frame;
   }
 
@@ -181,9 +209,11 @@
     for (const [index, source] of series.sources.entries()) {
       sources.append(link(source, index ? `来源 ${index + 1}` : '查看来源'));
     }
-    const seriesFavorite = favoriteButton(seriesKey(series), `${series.brand} ${dateLabel(series)} ${series.title ?? ''}`);
-    seriesFavorite.classList.add('series-favorite');
-    sources.append(seriesFavorite);
+    if (!isSnapshot) {
+      const seriesFavorite = favoriteButton(seriesKey(series), `${series.brand} ${dateLabel(series)} ${series.title ?? ''}`);
+      seriesFavorite.classList.add('series-favorite');
+      sources.append(seriesFavorite);
+    }
     heading.append(title, sources);
     box.append(heading);
 
@@ -202,15 +232,19 @@
     favoriteButtons.clear();
     visible = [];
     visibleSeries = 0;
+    unavailablePhotos = 0;
     const content = document.createDocumentFragment();
+    const hasFavorite = (id) => isSnapshot ? snapshotFavorites.has(id) : store.has(id);
     for (const series of seriesList) {
       if (brand.value && brand.value !== series.brand) continue;
       if (year.value && !series.season.endsWith(year.value)) continue;
       if (season.value && !series.season.startsWith(season.value)) continue;
       if (format.value && format.value !== series.format) continue;
-      const savedOnly = onlyFavorites.checked && !store.has(seriesKey(series));
-      const photos = groups.get(series.id).filter((photo) => photo.url && (!savedOnly || store.has(photo.id)));
-      if (savedOnly && !photos.length && !groups.get(series.id).some((photo) => store.has(photo.id))) continue;
+      const savedOnly = (isSnapshot || onlyFavorites.checked) && !hasFavorite(seriesKey(series));
+      const matches = groups.get(series.id).filter((photo) => !savedOnly || hasFavorite(photo.id));
+      if (savedOnly && !matches.length) continue;
+      const photos = matches.filter((photo) => photo.url);
+      if (isSnapshot) unavailablePhotos += matches.filter((photo) => !photo.url && hasFavorite(photo.id)).length;
       content.append(collection(series, photos));
       visibleSeries += 1;
     }
@@ -281,7 +315,7 @@
   }
 
   function scheduleSync() {
-    if (!savedToken) return;
+    if (isSnapshot || !savedToken) return;
     clearTimeout(syncTimer);
     syncTimer = setTimeout(syncFavorites, 850);
   }
@@ -354,5 +388,5 @@
   });
   showConnection();
   render();
-  if (savedToken) void syncFavorites();
+  if (!isSnapshot && savedToken) void syncFavorites();
 })();

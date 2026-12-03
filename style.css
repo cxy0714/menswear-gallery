@@ -41,6 +41,8 @@ button:not(:disabled), select { cursor: pointer; }
 .hero-photos img + img { border-left: 1px solid #bdc6b8; }
 
 #catalogue { padding-bottom: 64px; }
+.snapshot-view #catalogue { padding-top: clamp(24px, 4vw, 54px); }
+#snapshot-summary { margin-bottom: 3px; }
 .toolbar { display: flex; align-items: end; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
 .toolbar h2 { margin-bottom: 4px; font-size: clamp(1.4rem, 2.3vw, 2rem); line-height: 1.2; }
 .muted { color: var(--muted); font-size: .875rem; }
@@ -94,6 +96,7 @@ button:disabled { opacity: .48; }
 .look img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: contain; background: #e7e8e0; }
 .grid--campaign img { aspect-ratio: 3 / 2; }
 .look-caption { display: flex; align-items: baseline; align-content: center; flex-wrap: wrap; gap: 2px 8px; min-height: 44px; padding-right: 44px; font-size: .875rem; }
+.snapshot-view .look-caption { padding-right: 0; }
 .look:hover .look-caption { text-decoration: underline; text-underline-offset: .2em; }
 .detail-label { color: var(--muted); font-size: .8125rem; }
 .favorite {
@@ -128,7 +131,9 @@ dialog .muted, .sync-actions { margin-block: 10px; }
 .viewer-photo img { display: block; width: 100%; height: min(66dvh, 790px); object-fit: contain; color: #fbfaf1; }
 @media (max-width: 680px) {
   .wrap { width: calc(100% - 30px); }
+  .topbar { flex-wrap: wrap; gap: 0 12px; }
   .topbar-identity { flex-direction: column; align-items: start; padding-block: 8px; }
+  .topbar-actions { flex-wrap: wrap; margin-inline-start: auto; }
   .topbar-actions .subtle { padding-inline: 7px; }
   .intro { grid-template-columns: 1fr; margin-block: 18px 28px; }
   .intro-text { padding: 22px; }

@@ -1,6 +1,6 @@
 # 四季男装搭配图集
 
-**[打开在线图集](https://cxy0714.github.io/menswear-gallery/)** · [维护者主页](https://cxy0714.github.io/)
+**[打开在线图集](https://cxy0714.github.io/menswear-gallery/)** · [收藏快照](https://cxy0714.github.io/menswear-gallery/?view=favorites) · [维护者主页](https://cxy0714.github.io/)
 
 把国内外男装秀场、Lookbook 和品牌广告放在同一张照片图墙里。从整套造型到局部细节，都可以按品牌、年份、季节和发布形式翻看。
 
@@ -13,6 +13,12 @@
 收藏会保存在当前浏览器。需要跨设备同步时，在页头点「Gist 收藏同步」，填入带 `gist` 权限的 GitHub 令牌并登录。图集会在该 GitHub 账号下找到收藏 Gist，首次使用时会创建一个未公开列出的 Gist。
 
 登录后，当前浏览器会记住令牌，并在打开图集和收藏有改动时自动同步。点「退出同步」会清除当前浏览器里的令牌。换设备时，用同一 GitHub 账号的令牌登录即可。
+
+## 公开收藏快照
+
+图集页头的「收藏快照」展示维护者的收藏，每月更新。可直接翻看照片、按品牌筛选，或打开系列来源。
+
+维护者可以用 `python scripts/publish_favorite_snapshot.py` 生成 `favorites-snapshot.js`。加上 `--publish` 会通过已登录的 GitHub CLI 更新仓库里的快照文件。
 
 ## 本地运行
 
