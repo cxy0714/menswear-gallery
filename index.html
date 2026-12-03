@@ -6,11 +6,11 @@
   <meta name="description" content="按品牌、年份、季节和形式浏览男装秀场、Lookbook 与品牌广告，并收藏喜欢的搭配。">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://cdn.visie.io https://eletom.com https://glltn.com https://i2.chinanews.com.cn https://images.squarespace-cdn.com https://jtdapperfashionweek.com https://static1.squarespace.com https://theimpression.com https://universalworks.com https://us.nanamica.com https://www.1913group.com https://www.drakes.com https://www.highsnobiety.com https://x0.ifengimg.com; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>四季男装搭配图集</title>
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style.css?v=5">
   <script defer src="catalog.js"></script>
   <script defer src="public-photos.js"></script>
-  <script defer src="favorites.js"></script>
-  <script defer src="app.js?v=3"></script>
+  <script defer src="favorites.js?v=5"></script>
+  <script defer src="app.js?v=5"></script>
 </head>
 <body>
   <header class="masthead">
@@ -49,7 +49,7 @@
         <label class="check"><input id="only-favorites" type="checkbox">只看收藏</label>
         <button id="clear" type="button" class="secondary" hidden>清除筛选</button>
       </div>
-      <p id="storage-status" class="muted" role="status" hidden>浏览器无法保存本地收藏。当前页面仍可浏览与导出。</p>
+      <p id="storage-status" class="muted" role="status" hidden>浏览器无法保存本地收藏，刷新可能丢失本次改动。</p>
       <div id="series" class="collections"></div>
       <noscript><p class="empty">启用 JavaScript 后即可使用筛选和收藏。</p></noscript>
     </section>
@@ -80,17 +80,16 @@
     <header class="dialog-header">
       <h2 id="sync-title">Gist 收藏同步</h2><button data-close="sync-dialog" class="secondary" type="button">关闭</button>
     </header>
-    <p class="muted">在另一台设备使用同一个 Gist，同步系列和照片收藏。未列出的 Gist 可被知道链接的人查看。</p>
-    <label>Gist 链接或 ID<input id="gist-id" type="text" placeholder="留空以新建未列出的 Gist" spellcheck="false"></label>
-    <label>GitHub 令牌<input id="gist-token" type="password" autocomplete="off" spellcheck="false"></label>
-    <p class="muted">令牌只用于本次同步。<a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Menswear%20Gallery" target="_blank" rel="noreferrer">创建带 gist 权限的令牌</a></p>
-    <button id="sync" class="primary" type="button">同步收藏</button>
+    <p class="muted" id="sync-intro"></p>
+    <form id="sync-form" autocomplete="off">
+      <label id="token-field">GitHub 令牌<input id="gist-token" type="password" autocomplete="off" spellcheck="false"></label>
+      <p class="muted" id="token-help">令牌会保存在当前浏览器。<a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Menswear%20Gallery" target="_blank" rel="noreferrer">创建带 gist 权限的令牌</a></p>
+      <div class="sync-actions">
+        <button id="sync" class="primary" type="submit">登录并同步</button>
+        <button id="sync-signout" class="secondary" type="button" hidden>退出同步</button>
+      </div>
+    </form>
     <p id="sync-status" class="muted" role="status"></p>
-    <a id="gist-link" href="https://gist.github.com/" target="_blank" rel="noreferrer" hidden>打开该 Gist</a>
-    <div class="transfer">
-      <button id="export" class="secondary" type="button">导出收藏</button>
-      <label class="secondary file-control">导入收藏<input id="import" type="file" accept=".json,application/json"></label>
-    </div>
   </dialog>
 </body>
 </html>

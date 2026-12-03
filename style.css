@@ -72,9 +72,6 @@ select { min-width: 122px; max-width: min(100%, 210px); }
 .primary { color: #fff; background: var(--green); border-color: var(--green); }
 .secondary:hover:not(:disabled), .subtle:hover:not(:disabled) { background: #e8ebe2; }
 button:disabled { opacity: .48; }
-.file-control { position: relative; cursor: pointer; }
-.file-control input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
-.file-control:focus-within { outline: 2px solid #8c6626; outline-offset: 4px; }
 .empty, #storage-status { margin-top: 15px; }
 
 .collection { padding-top: 26px; }
@@ -119,8 +116,8 @@ dialog { width: min(94vw, 560px); max-height: 92dvh; padding: 20px; border: 0; c
 dialog::backdrop { background: rgb(16 22 17 / .82); }
 .dialog-header, .viewer-head, .viewer-nav { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 12px; }
 .dialog-header h2 { font-size: 1.3rem; }
-dialog > label, dialog > .primary, dialog .muted { margin-block: 10px; }
-.transfer { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 12px; display: flex; flex-wrap: wrap; gap: 8px; }
+dialog .muted, .sync-actions { margin-block: 10px; }
+.sync-actions { display: flex; flex-wrap: wrap; gap: 8px; }
 .viewer { width: min(94vw, 720px); max-height: 94dvh; padding: 0; }
 .viewer-panel { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; max-height: inherit; }
 .viewer-head, .viewer-nav { padding: 10px 14px; }

@@ -17,6 +17,8 @@
   let visible = [];
   let visibleSeries = 0;
   let active = 0;
+  let favoriteRevision = 0;
+  let renderAfterViewing = false;
 
   const seriesList = [...catalogue].sort((a, b) => b.season.slice(2).localeCompare(a.season.slice(2))
     || a.season.slice(0, 2).localeCompare(b.season.slice(0, 2))
@@ -37,7 +39,6 @@
     }
     return [series.id, records];
   }));
-  const known = new Set([...Array.from(groups.values()).flatMap((photos) => photos.map((photo) => photo.id)), ...catalogue.map(seriesKey)]);
   const brands = [...new Set(catalogue.map((series) => series.brand))].sort((a, b) => a.localeCompare(b, 'zh-CN'));
   const years = [...new Set(catalogue.map((item) => item.season.slice(2)))].sort().reverse();
   for (const name of brands) brand.add(new Option(name, name));
@@ -102,7 +103,7 @@
   }
 
   function updateCount() {
-    element('result').textContent = `${visibleSeries} 个系列 · ${visible.length} 张照片 · ${store.export().favorites.length} 项收藏`;
+    element('result').textContent = `${visibleSeries} 个系列 · ${visible.length} 张照片 · ${store.count} 项收藏`;
   }
 
   function refreshFavorite(node, id, showLabel = false) {
@@ -114,6 +115,7 @@
   function toggleFavorite(id) {
     store.set(id, !store.has(id));
     store.persist();
+    favoriteRevision += 1;
     const node = favoriteButtons.get(id);
     if (node) refreshFavorite(node, id);
     if (viewer.open) refreshFavorite(viewerFavorite, id, true);
@@ -124,6 +126,7 @@
       updateCount();
     }
     element('storage-status').hidden = !store.readOnly;
+    scheduleSync();
   }
 
   function favoriteButton(id, label) {
@@ -231,9 +234,10 @@
   }
   viewer.addEventListener('close', () => {
     element('large-photo').removeAttribute('src');
-    if (onlyFavorites.checked) {
+    if (onlyFavorites.checked || renderAfterViewing) {
+      renderAfterViewing = false;
       render();
-      onlyFavorites.focus();
+      if (onlyFavorites.checked) onlyFavorites.focus();
     }
   });
   viewer.addEventListener('keydown', (event) => {
@@ -246,55 +250,109 @@
   element('next').addEventListener('click', () => viewAt(active + 1));
 
   const syncStatus = element('sync-status');
-  const gistLink = element('gist-link');
-  const gistInput = element('gist-id');
-  const token = element('gist-token');
+  const tokenInput = element('gist-token');
   const sync = element('sync');
+  const signOut = element('sync-signout');
+  const tokenKey = 'menswear-gallery:favorites:token';
+  let savedToken = '';
+  let syncTimer;
+  let syncing = false;
+  try { savedToken = localStorage.getItem(tokenKey) || ''; }
+  catch { /* The archive still works without browser storage. */ }
 
-  function setGistLink(id) {
-    gistInput.value = id;
-    gistLink.hidden = !id;
-    if (id) gistLink.href = `https://gist.github.com/${id}`;
+  function showConnection() {
+    const connected = Boolean(savedToken);
+    element('token-field').hidden = connected;
+    element('token-help').hidden = connected;
+    element('sync-intro').textContent = connected ? '已连接 GitHub。收藏会自动同步。' : '用 GitHub 令牌登录，图集会自动找到你的收藏。';
+    signOut.hidden = !connected;
+    sync.textContent = connected ? '同步收藏' : '登录并同步';
   }
-  setGistLink(store.id);
-  element('open-sync').addEventListener('click', () => syncDialog.showModal());
-  syncDialog.addEventListener('close', () => { token.value = ''; });
-  sync.addEventListener('click', async () => {
-    const secret = token.value;
-    token.value = '';
+
+  function saveToken(value) {
+    savedToken = value;
+    try {
+      if (value) localStorage.setItem(tokenKey, value);
+      else localStorage.removeItem(tokenKey);
+      return true;
+    } catch {
+      return false;
+    }
+  }
+
+  function scheduleSync() {
+    if (!savedToken) return;
+    clearTimeout(syncTimer);
+    syncTimer = setTimeout(syncFavorites, 850);
+  }
+
+  async function syncFavorites(newToken = '') {
+    if (syncing) return;
+    const token = newToken || savedToken;
+    if (!token) {
+      syncStatus.textContent = '请输入有 gist 权限的 GitHub 令牌。';
+      tokenInput.focus();
+      return;
+    }
+    clearTimeout(syncTimer);
+    const revision = favoriteRevision;
+    syncing = true;
     sync.disabled = true;
+    signOut.disabled = true;
     syncStatus.textContent = '正在同步收藏…';
     try {
-      setGistLink(await store.sync(gistInput.value, secret));
-      syncStatus.textContent = `已同步 ${store.export().favorites.length} 项收藏。`;
-      render();
+      await store.sync(token);
+      const remembered = !newToken || saveToken(newToken);
+      syncStatus.textContent = `已同步 ${store.count} 项收藏。${remembered ? '' : '当前浏览器无法记住登录。'}`;
+      if (viewer.open) {
+        renderAfterViewing = true;
+        updateCount();
+      } else {
+        render();
+      }
     } catch (error) {
-      syncStatus.textContent = error instanceof Error ? error.message : '同步失败。';
+      if (!newToken && error.status === 401) {
+        saveToken('');
+        store.disconnect();
+        syncStatus.textContent = '令牌已失效，请重新登录。';
+      } else {
+        syncStatus.textContent = error instanceof Error ? error.message : '同步失败。';
+      }
     } finally {
+      syncing = false;
       sync.disabled = false;
+      signOut.disabled = false;
+      showConnection();
+      if (favoriteRevision !== revision) scheduleSync();
     }
-  });
+  }
 
-  element('export').addEventListener('click', () => {
-    const url = URL.createObjectURL(new Blob([JSON.stringify(store.export(), null, 2)], { type: 'application/json' }));
-    const item = tag('a');
-    item.href = url;
-    item.download = 'menswear-favorites.json';
-    item.click();
-    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  element('open-sync').addEventListener('click', () => syncDialog.showModal());
+  syncDialog.addEventListener('close', () => { tokenInput.value = ''; });
+  element('sync-form').addEventListener('submit', (event) => {
+    event.preventDefault();
+    const token = tokenInput.value.trim();
+    tokenInput.value = '';
+    void syncFavorites(token);
   });
-  element('import').addEventListener('change', async (event) => {
-    const file = event.target.files[0];
-    if (!file) return;
-    try {
-      const count = store.import(JSON.parse(await file.text()), known);
-      syncStatus.textContent = `已导入 ${count} 项收藏。`;
-      render();
-    } catch (error) {
-      syncStatus.textContent = error.message;
-    } finally {
-      event.target.value = '';
-    }
+  signOut.addEventListener('click', () => {
+    const cleared = saveToken('');
+    clearTimeout(syncTimer);
+    store.disconnect();
+    syncStatus.textContent = cleared ? '已退出收藏同步。' : '浏览器无法清除令牌，请清除本网站的存储。';
+    showConnection();
+    tokenInput.focus();
   });
+  window.addEventListener('storage', (event) => {
+    if (event.key !== tokenKey || (event.newValue ?? '') === savedToken) return;
+    clearTimeout(syncTimer);
+    savedToken = event.newValue ?? '';
+    store.disconnect();
+    showConnection();
+    if (savedToken) scheduleSync();
+    else syncStatus.textContent = '已退出收藏同步。';
+  });
+  showConnection();
   render();
+  if (savedToken) void syncFavorites();
 })();
