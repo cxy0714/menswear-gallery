@@ -4,19 +4,22 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="按品牌、年份、季节和形式浏览男装秀场、Lookbook 与品牌广告，并收藏喜欢的搭配。">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: https://cdn.visie.io https://eletom.com https://glltn.com https://i2.chinanews.com.cn https://images.squarespace-cdn.com https://jtdapperfashionweek.com https://static1.squarespace.com https://theimpression.com https://universalworks.com https://us.nanamica.com https://www.1913group.com https://www.drakes.com https://www.highsnobiety.com https://x0.ifengimg.com; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://cdn.visie.io https://eletom.com https://glltn.com https://i2.chinanews.com.cn https://images.squarespace-cdn.com https://jtdapperfashionweek.com https://static1.squarespace.com https://theimpression.com https://universalworks.com https://us.nanamica.com https://www.1913group.com https://www.drakes.com https://www.highsnobiety.com https://x0.ifengimg.com; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>四季男装搭配图集</title>
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
   <script defer src="catalog.js"></script>
   <script defer src="public-photos.js"></script>
   <script defer src="favorites.js"></script>
-  <script defer src="app.js?v=2"></script>
+  <script defer src="app.js?v=3"></script>
 </head>
 <body>
   <header class="masthead">
     <div class="topbar wrap">
       <a class="brand" href="#catalogue">穿搭参考</a>
-      <button id="open-sync" type="button" class="subtle">Gist 收藏同步</button>
+      <nav class="topbar-actions" aria-label="网站工具">
+        <a class="subtle" href="https://github.com/cxy0714/menswear-gallery" target="_blank" rel="noopener noreferrer">GitHub 项目</a>
+        <button id="open-sync" type="button" class="subtle">Gist 收藏同步</button>
+      </nav>
     </div>
   </header>
   <main class="wrap">
@@ -33,10 +36,6 @@
         <div>
           <h2 id="catalogue-title">浏览照片</h2>
           <p id="result" class="muted" role="status"></p>
-        </div>
-        <div class="archive-control">
-          <label class="secondary file-control">加载本地照片<input id="archive" type="file" webkitdirectory multiple></label>
-          <p id="archive-status" class="muted" role="status"></p>
         </div>
       </div>
       <div class="filters" aria-label="筛选照片">

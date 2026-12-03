@@ -20,6 +20,8 @@ button:not(:disabled), select { cursor: pointer; }
 .masthead { border-bottom: 1px solid var(--line); }
 .topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 58px; }
 .brand { color: var(--green); font-size: .875rem; font-weight: 650; text-decoration: none; }
+.topbar-actions { display: flex; align-items: center; justify-content: end; }
+.topbar-actions a { text-decoration: none; }
 
 .intro {
   display: grid;
@@ -39,7 +41,6 @@ button:not(:disabled), select { cursor: pointer; }
 #catalogue { padding-bottom: 64px; }
 .toolbar { display: flex; align-items: end; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
 .toolbar h2 { margin-bottom: 4px; font-size: clamp(1.4rem, 2.3vw, 2rem); line-height: 1.2; }
-.archive-control { text-align: right; }
 .muted { color: var(--muted); font-size: .875rem; }
 .filters { display: flex; align-items: end; flex-wrap: wrap; gap: 10px 12px; padding: 13px 0 22px; border-bottom: 1px solid var(--line); }
 label { display: grid; gap: 4px; font-size: .875rem; }
@@ -134,7 +135,6 @@ dialog > label, dialog > .primary, dialog .muted { margin-block: 10px; }
   .intro-meta { margin-bottom: 8px; }
   .hero-photos { height: clamp(140px, 42vw, 245px); }
   .hero-photos img { object-position: 50% 18%; }
-  .archive-control { text-align: left; }
   .filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   select { width: 100%; min-width: 0; max-width: none; }
   #clear { justify-self: start; }

@@ -7,8 +7,6 @@
   const cities = { Milan: '米兰', Paris: '巴黎', London: '伦敦', Dubai: '迪拜', 'Los Angeles': '洛杉矶' };
   const seriesKey = (series) => `series:${series.id}`;
   const photoKey = (path) => `photo:${path}`;
-  const localPaths = new Set(catalogue.flatMap((series) => series.photos.map(([path]) => path)));
-  const localPhotos = new Map();
   const [brand, year, season, format, onlyFavorites] = ['brand', 'year', 'season', 'format', 'only-favorites'].map(element);
   const filters = [brand, year, season, format, onlyFavorites];
   const syncDialog = element('sync-dialog');
@@ -86,23 +84,19 @@
     return [photo.series.brand, dateLabel(photo.series), photo.series.title, photoLabel(photo), photo.detail && '局部／细节'].filter(Boolean).join(' · ');
   }
 
-  function imageFor(photo) {
-    return localPhotos.get(photo.path) ?? photo.url;
-  }
-
   function image(photo, loading = 'lazy') {
     const node = tag('img');
     node.alt = description(photo);
     node.loading = loading;
     node.decoding = 'async';
     node.referrerPolicy = 'no-referrer';
-    node.src = imageFor(photo);
+    node.src = photo.url;
     return node;
   }
 
   for (const [name, period, number] of [['Ralph Lauren', 'FW2026', 12], ['Zegna', 'FW2026', 5]]) {
     const series = seriesList.find((item) => item.brand === name && item.season === period && item.format === 'Runway');
-    const photos = groups.get(series?.id)?.filter(imageFor) ?? [];
+    const photos = groups.get(series?.id)?.filter((photo) => photo.url) ?? [];
     const photo = photos.find((item) => item.number === number) ?? photos[0];
     if (photo) element('hero-photos').append(image(photo, 'eager'));
   }
@@ -149,7 +143,7 @@
     element('photo-title').textContent = title;
     expanded.alt = title;
     expanded.referrerPolicy = 'no-referrer';
-    expanded.src = imageFor(photo);
+    expanded.src = photo.url;
     element('photo-original').href = expanded.src;
     const source = element('photo-source');
     source.hidden = !photo.source;
@@ -212,7 +206,7 @@
       if (season.value && !series.season.startsWith(season.value)) continue;
       if (format.value && format.value !== series.format) continue;
       const savedOnly = onlyFavorites.checked && !store.has(seriesKey(series));
-      const photos = groups.get(series.id).filter((photo) => (!savedOnly || store.has(photo.id)) && imageFor(photo));
+      const photos = groups.get(series.id).filter((photo) => photo.url && (!savedOnly || store.has(photo.id)));
       if (savedOnly && !photos.length && !groups.get(series.id).some((photo) => store.has(photo.id))) continue;
       content.append(collection(series, photos));
       visibleSeries += 1;
@@ -222,17 +216,6 @@
     element('clear').hidden = !filters.some((filter) => filter.type === 'checkbox' ? filter.checked : filter.value);
     updateCount();
   }
-
-  element('archive').addEventListener('change', (event) => {
-    for (const url of localPhotos.values()) URL.revokeObjectURL(url);
-    localPhotos.clear();
-    for (const file of event.target.files) {
-      const relative = file.webkitRelativePath.split('/').slice(1).join('/');
-      if (localPaths.has(relative)) localPhotos.set(relative, URL.createObjectURL(file));
-    }
-    element('archive-status').textContent = localPhotos.size ? `已加载 ${localPhotos.size} 张本地照片` : '请选择 runway_reference 目录。';
-    render();
-  });
 
   for (const filter of filters) filter.addEventListener('change', render);
   element('clear').addEventListener('click', () => {
