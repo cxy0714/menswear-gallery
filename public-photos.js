@@ -7846,6 +7846,2281 @@ window.MENSWEAR_PUBLIC_PHOTOS = {
           "detail": false
         }
       ]
+    },
+    "cos-campaign-fw2026": {
+      "source": "https://visie.io/project/cos-fall-2026-ad-campaign-2026",
+      "photos": [
+        {
+          "id": "visie-732192",
+          "url": "https://cdn.visie.io/public/project/64281/image/cos-fall-2026-ad-campaign-2026-732192_medium.webp",
+          "number": 12,
+          "detail": false
+        },
+        {
+          "id": "visie-732197",
+          "url": "https://cdn.visie.io/public/project/64281/image/cos-fall-2026-ad-campaign-2026-732197_medium.webp",
+          "number": 13,
+          "detail": false
+        },
+        {
+          "id": "visie-732200",
+          "url": "https://cdn.visie.io/public/project/64281/image/cos-fall-2026-ad-campaign-2026-732200_medium.webp",
+          "number": 14,
+          "detail": false
+        },
+        {
+          "id": "visie-732214",
+          "url": "https://cdn.visie.io/public/project/64281/image/cos-fall-2026-ad-campaign-2026-732214_medium.webp",
+          "number": 16,
+          "detail": false
+        },
+        {
+          "id": "visie-732216",
+          "url": "https://cdn.visie.io/public/project/64281/image/cos-fall-2026-ad-campaign-2026-732216_medium.webp",
+          "number": 17,
+          "detail": false
+        },
+        {
+          "id": "visie-732220",
+          "url": "https://cdn.visie.io/public/project/64281/image/cos-fall-2026-ad-campaign-2026-732220_medium.webp",
+          "number": 19,
+          "detail": false
+        },
+        {
+          "id": "visie-732223",
+          "url": "https://cdn.visie.io/public/project/64281/image/cos-fall-2026-ad-campaign-2026-732223_medium.webp",
+          "number": 20,
+          "detail": false
+        }
+      ]
+    },
+    "pronounce-fw2026": {
+      "source": "https://jtdapperfashionweek.com/2026/01/19/pronounce-fall-winter-2026-2027-at-milan-mens-fashion-week/",
+      "photos": [
+        {
+          "id": "wp-199889",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17688009159212667171276694300207-682x1024.jpg",
+          "number": 1,
+          "detail": false
+        },
+        {
+          "id": "wp-199890",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17688009156951699898932999318764-682x1024.jpg",
+          "number": 2,
+          "detail": false
+        },
+        {
+          "id": "wp-199887",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17688009158193911503177335410544-682x1024.jpg",
+          "number": 4,
+          "detail": false
+        },
+        {
+          "id": "wp-199888",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17688009162091359842736442934362-682x1024.jpg",
+          "number": 5,
+          "detail": false
+        },
+        {
+          "id": "wp-199891",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-1768800916412323196393397013912-682x1024.jpg",
+          "number": 6,
+          "detail": false
+        },
+        {
+          "id": "wp-199893",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17688009165028868690482906044945-682x1024.jpg",
+          "number": 8,
+          "detail": false
+        },
+        {
+          "id": "wp-199894",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17688009163084365875481434580614-682x1024.jpg",
+          "number": 9,
+          "detail": false
+        },
+        {
+          "id": "wp-199895",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17688009167042409321468978056793-682x1024.jpg",
+          "number": 10,
+          "detail": false
+        },
+        {
+          "id": "wp-199897",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17688009169956945395941385122605-682x1024.jpg",
+          "number": 12,
+          "detail": false
+        },
+        {
+          "id": "wp-199898",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17688009167956107176458868790255-682x1024.jpg",
+          "number": 13,
+          "detail": false
+        },
+        {
+          "id": "wp-199899",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17688009171994641371460882469979-682x1024.jpg",
+          "number": 14,
+          "detail": false
+        },
+        {
+          "id": "wp-199905",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17688009176017393091821563686873-682x1024.jpg",
+          "number": 16,
+          "detail": false
+        },
+        {
+          "id": "wp-199901",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17688009175076978922911497752849-682x1024.jpg",
+          "number": 17,
+          "detail": false
+        },
+        {
+          "id": "wp-199903",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17688009172912405827924126396952-682x1024.jpg",
+          "number": 19,
+          "detail": false
+        },
+        {
+          "id": "wp-199904",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17688009177008152955769861593756-683x1024.jpg",
+          "number": 20,
+          "detail": false
+        },
+        {
+          "id": "wp-199906",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17688009180066534457130708320812-682x1024.jpg",
+          "number": 21,
+          "detail": false
+        },
+        {
+          "id": "wp-199907",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17688009182726901302835887208996-683x1024.jpg",
+          "number": 23,
+          "detail": false
+        },
+        {
+          "id": "wp-199909",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17688009177996399800331064883319-682x1024.jpg",
+          "number": 24,
+          "detail": false
+        },
+        {
+          "id": "wp-199910",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17688009179044460971618536155924-682x1024.jpg",
+          "number": 25,
+          "detail": false
+        },
+        {
+          "id": "wp-199912",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17688009187441900209172287810481-682x1024.jpg",
+          "number": 27,
+          "detail": false
+        },
+        {
+          "id": "wp-199913",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17688009185267028237126955759924-682x1024.jpg",
+          "number": 28,
+          "detail": false
+        },
+        {
+          "id": "wp-199914",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17688009186454494482977386328336-682x1024.jpg",
+          "number": 29,
+          "detail": false
+        },
+        {
+          "id": "wp-199916",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17688009189616897360380505046290-682x1024.jpg",
+          "number": 31,
+          "detail": false
+        },
+        {
+          "id": "wp-199917",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17688009190913622192736529378014-682x1024.jpg",
+          "number": 32,
+          "detail": false
+        }
+      ]
+    },
+    "pronounce-fw2025": {
+      "source": "https://jtdapperfashionweek.com/2025/01/20/pronounce-fw25-at-milan-mens-fashion-week/",
+      "photos": [
+        {
+          "id": "wp-152917",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/01/wp-17373347612438389119177311748945-682x1024.jpg",
+          "number": 1,
+          "detail": false
+        },
+        {
+          "id": "wp-152918",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/01/wp-17373347613777224831072549644591-682x1024.jpg",
+          "number": 2,
+          "detail": false
+        },
+        {
+          "id": "wp-152920",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/01/wp-17373347616413245130219116613793-682x1024.jpg",
+          "number": 4,
+          "detail": false
+        },
+        {
+          "id": "wp-152921",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/01/wp-1737334761737142571754823364250-682x1024.jpg",
+          "number": 5,
+          "detail": false
+        },
+        {
+          "id": "wp-152922",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/01/wp-17373347618393334597266335545996-682x1024.jpg",
+          "number": 6,
+          "detail": false
+        },
+        {
+          "id": "wp-152924",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/01/wp-17373347620471820679148663138710-682x1024.jpg",
+          "number": 8,
+          "detail": false
+        },
+        {
+          "id": "wp-152925",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/01/wp-1737334762259372206566088364394-682x1024.jpg",
+          "number": 9,
+          "detail": false
+        },
+        {
+          "id": "wp-152926",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/01/wp-17373347621511338259708646909431-682x1024.jpg",
+          "number": 10,
+          "detail": false
+        },
+        {
+          "id": "wp-152928",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/01/wp-17373347624524869023622555279388-682x1024.jpg",
+          "number": 12,
+          "detail": false
+        },
+        {
+          "id": "wp-152929",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/01/wp-17373347626693254377889133528336-682x1024.jpg",
+          "number": 13,
+          "detail": false
+        },
+        {
+          "id": "wp-152930",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/01/wp-17373347628835835297456151180151-682x1024.jpg",
+          "number": 14,
+          "detail": false
+        },
+        {
+          "id": "wp-152932",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/01/wp-17373347627741067021653095606955-682x1024.jpg",
+          "number": 16,
+          "detail": false
+        },
+        {
+          "id": "wp-152933",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/01/wp-17373347630707142727104313856620-682x1024.jpg",
+          "number": 17,
+          "detail": false
+        },
+        {
+          "id": "wp-152935",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/01/wp-17373347633424778100036053668299-682x1024.jpg",
+          "number": 19,
+          "detail": false
+        },
+        {
+          "id": "wp-152936",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/01/wp-17373347635123500523629304086079-682x1024.jpg",
+          "number": 20,
+          "detail": false
+        },
+        {
+          "id": "wp-152937",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/01/wp-17373347636116923929169480279814-682x1024.jpg",
+          "number": 21,
+          "detail": false
+        },
+        {
+          "id": "wp-152939",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/01/wp-1737334763823993703411989910990-682x1024.jpg",
+          "number": 23,
+          "detail": false
+        },
+        {
+          "id": "wp-152940",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/01/wp-17373347639407770827669571249399-682x1024.jpg",
+          "number": 24,
+          "detail": false
+        },
+        {
+          "id": "wp-152941",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/01/wp-17373347640551515829402240737311-682x1024.jpg",
+          "number": 25,
+          "detail": false
+        },
+        {
+          "id": "wp-152943",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/01/wp-17373347642541963432090051801487-682x1024.jpg",
+          "number": 27,
+          "detail": false
+        },
+        {
+          "id": "wp-152944",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/01/wp-17373347643645563017840455906017-682x1024.jpg",
+          "number": 28,
+          "detail": false
+        },
+        {
+          "id": "wp-152945",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/01/wp-17373347644601329992385279598453-682x1024.jpg",
+          "number": 29,
+          "detail": false
+        },
+        {
+          "id": "wp-152947",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/01/wp-17373347646691640727859358968953-682x1024.jpg",
+          "number": 31,
+          "detail": false
+        },
+        {
+          "id": "wp-152948",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/01/wp-17373347648138323736058858211841-682x1024.jpg",
+          "number": 32,
+          "detail": false
+        }
+      ]
+    },
+    "junya-watanabe-man-ss2027": {
+      "source": "https://jtdapperfashionweek.com/2026/06/26/junya-watanabe-men-spring-summer-2027-at-paris-fashion-week/",
+      "photos": [
+        {
+          "id": "wp-223275",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17824828806918653203807008712867-682x1024.jpg",
+          "number": 1,
+          "detail": false
+        },
+        {
+          "id": "wp-223279",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17824828811302901049499616969156-682x1024.jpg",
+          "number": 4,
+          "detail": false
+        },
+        {
+          "id": "wp-223281",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-1782482881854492330323979863059-682x1024.jpg",
+          "number": 6,
+          "detail": false
+        },
+        {
+          "id": "wp-223295",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17824828845671759862277542131537-682x1024.jpg",
+          "number": 9,
+          "detail": false
+        },
+        {
+          "id": "wp-223284",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17824828831288695171455811680014-682x1024.jpg",
+          "number": 12,
+          "detail": false
+        },
+        {
+          "id": "wp-223286",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17824828816945078248454696215275-682x1024.jpg",
+          "number": 14,
+          "detail": false
+        },
+        {
+          "id": "wp-223288",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17824828819935772080493025164114-682x1024.jpg",
+          "number": 17,
+          "detail": false
+        },
+        {
+          "id": "wp-223292",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17824828834116523088159551398458-682x1024.jpg",
+          "number": 20,
+          "detail": false
+        },
+        {
+          "id": "wp-223294",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17824828835654340513078527868651-682x1024.jpg",
+          "number": 22,
+          "detail": false
+        },
+        {
+          "id": "wp-223298",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17824828838567393833210167975057-682x1024.jpg",
+          "number": 25,
+          "detail": false
+        },
+        {
+          "id": "wp-223301",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17824828842802579760152202527035-682x1024.jpg",
+          "number": 28,
+          "detail": false
+        },
+        {
+          "id": "wp-223303",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17824828851323742618446920443938-682x1024.jpg",
+          "number": 30,
+          "detail": false
+        },
+        {
+          "id": "wp-223306",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17824828849859010015619372625462-682x1024.jpg",
+          "number": 33,
+          "detail": false
+        },
+        {
+          "id": "wp-223311",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17824828864427535802055285789865-682x1024.jpg",
+          "number": 35,
+          "detail": false
+        },
+        {
+          "id": "wp-223314",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-1782482885558705925381944228130-683x1024.jpg",
+          "number": 38,
+          "detail": false
+        },
+        {
+          "id": "wp-223317",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17824828868582585871697879229463-682x1024.jpg",
+          "number": 41,
+          "detail": false
+        },
+        {
+          "id": "wp-223319",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17824828867228485727518988804351-682x1024.jpg",
+          "number": 43,
+          "detail": false
+        },
+        {
+          "id": "wp-223308",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17824828857087289938455357383297-682x1024.jpg",
+          "number": 46,
+          "detail": false
+        },
+        {
+          "id": "wp-223327",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17824828883008317453092286405444-682x1024.jpg",
+          "number": 49,
+          "detail": false
+        },
+        {
+          "id": "wp-223323",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17824828878636924020692357631517-683x1024.jpg",
+          "number": 51,
+          "detail": false
+        },
+        {
+          "id": "wp-223326",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17824828881533724105678736478954-682x1024.jpg",
+          "number": 54,
+          "detail": false
+        },
+        {
+          "id": "wp-223330",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17824828888595221806260043212166-682x1024.jpg",
+          "number": 57,
+          "detail": false
+        },
+        {
+          "id": "wp-223332",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17824828890097294101722033164726-682x1024.jpg",
+          "number": 59,
+          "detail": false
+        },
+        {
+          "id": "wp-223335",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17824828894394061434680451963328-682x1024.jpg",
+          "number": 62,
+          "detail": false
+        }
+      ]
+    },
+    "todd-snyder-fw2025": {
+      "source": "https://jtdapperfashionweek.com/2025/02/08/todd-snyder-fall-winter-2025-at-new-york-fashion-week/",
+      "photos": [
+        {
+          "id": "wp-158604",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/02/wp-17390000473962737442809275709320-682x1024.jpg",
+          "number": 1,
+          "detail": false
+        },
+        {
+          "id": "wp-158607",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/02/wp-17390000478115616574611258807176-682x1024.jpg",
+          "number": 4,
+          "detail": false
+        },
+        {
+          "id": "wp-158610",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/02/wp-1739000047907477148557444681915-682x1024.jpg",
+          "number": 7,
+          "detail": false
+        },
+        {
+          "id": "wp-158612",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/02/wp-17390000482162483388546289338083-682x1024.jpg",
+          "number": 9,
+          "detail": false
+        },
+        {
+          "id": "wp-158615",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/02/wp-17390000485155769098027742468885-682x1024.jpg",
+          "number": 12,
+          "detail": false
+        },
+        {
+          "id": "wp-158618",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/02/wp-17390000488175410948749327987689-682x1024.jpg",
+          "number": 15,
+          "detail": false
+        },
+        {
+          "id": "wp-158621",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/02/wp-17390000491172494902199373758182-682x1024.jpg",
+          "number": 18,
+          "detail": false
+        },
+        {
+          "id": "wp-158624",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/02/wp-17390000495812941166802347907516-682x1024.jpg",
+          "number": 21,
+          "detail": false
+        },
+        {
+          "id": "wp-158627",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/02/wp-17390000497724303983759468819615-682x1024.jpg",
+          "number": 24,
+          "detail": false
+        },
+        {
+          "id": "wp-158629",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/02/wp-17390000499723104491616392168232-682x1024.jpg",
+          "number": 26,
+          "detail": false
+        },
+        {
+          "id": "wp-158632",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/02/wp-17390000502778725490356188748336-682x1024.jpg",
+          "number": 29,
+          "detail": false
+        },
+        {
+          "id": "wp-158635",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/02/wp-17390000507258897791710107038106-682x1024.jpg",
+          "number": 32,
+          "detail": false
+        },
+        {
+          "id": "wp-158638",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/02/wp-17390000509357676891570997871745-682x1024.jpg",
+          "number": 35,
+          "detail": false
+        },
+        {
+          "id": "wp-158641",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/02/wp-17390000513322546520723757252143-682x1024.jpg",
+          "number": 38,
+          "detail": false
+        },
+        {
+          "id": "wp-158644",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/02/wp-17390000516097355606100542638687-682x1024.jpg",
+          "number": 41,
+          "detail": false
+        },
+        {
+          "id": "wp-158646",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/02/wp-17390000520483728786877094447967-682x1024.jpg",
+          "number": 43,
+          "detail": false
+        },
+        {
+          "id": "wp-158649",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/02/wp-17390000521632436048958871178322-682x1024.jpg",
+          "number": 46,
+          "detail": false
+        },
+        {
+          "id": "wp-158652",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/02/wp-1739000052739413644904569529285-682x1024.jpg",
+          "number": 49,
+          "detail": false
+        },
+        {
+          "id": "wp-158655",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/02/wp-17390000531477276453603094424256-682x1024.jpg",
+          "number": 52,
+          "detail": false
+        },
+        {
+          "id": "wp-158658",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/02/wp-17390000535093445769317576918560-682x1024.jpg",
+          "number": 55,
+          "detail": false
+        },
+        {
+          "id": "wp-158665",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/02/wp-17390004647976081678740331861519-682x1024.jpg",
+          "number": 58,
+          "detail": false
+        },
+        {
+          "id": "wp-158667",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/02/wp-17390004649142633298309948047232-682x1024.jpg",
+          "number": 60,
+          "detail": false
+        },
+        {
+          "id": "wp-158669",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/02/wp-1739000465348497485791707506427-682x1024.jpg",
+          "number": 63,
+          "detail": false
+        },
+        {
+          "id": "wp-158670",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/02/wp-17390004651171588191304270923256-682x1024.jpg",
+          "number": 66,
+          "detail": false
+        }
+      ]
+    },
+    "paul-smith-ss2026": {
+      "source": "https://jtdapperfashionweek.com/2025/06/24/paul-smith-men-spring-summer-2026-at-milan-mens-fashion-week/",
+      "photos": [
+        {
+          "id": "wp-176760",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/06/wp-17507082987708047148122485683701-682x1024.jpg",
+          "number": 1,
+          "detail": false
+        },
+        {
+          "id": "wp-176761",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/06/wp-17507082990256419105836396157628-682x1024.jpg",
+          "number": 2,
+          "detail": false
+        },
+        {
+          "id": "wp-176763",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/06/wp-17507082994446150118306431247607-683x1024.jpg",
+          "number": 4,
+          "detail": false
+        },
+        {
+          "id": "wp-176764",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/06/wp-17507082996512000705553790526481-682x1024.jpg",
+          "number": 5,
+          "detail": false
+        },
+        {
+          "id": "wp-176765",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/06/wp-17507082998621471002610623439913-682x1024.jpg",
+          "number": 6,
+          "detail": false
+        },
+        {
+          "id": "wp-176766",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/06/wp-17507083000645401614251647849091-682x1024.jpg",
+          "number": 7,
+          "detail": false
+        },
+        {
+          "id": "wp-176768",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/06/wp-1750708300478965926505879128664-682x1024.jpg",
+          "number": 9,
+          "detail": false
+        },
+        {
+          "id": "wp-176769",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/06/wp-17507083006875874660513078368635-682x1024.jpg",
+          "number": 10,
+          "detail": false
+        },
+        {
+          "id": "wp-176770",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/06/wp-17507083008914300142742641823414-683x1024.jpg",
+          "number": 11,
+          "detail": false
+        },
+        {
+          "id": "wp-176771",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/06/wp-17507083013175619830306058098946-682x1024.jpg",
+          "number": 12,
+          "detail": false
+        },
+        {
+          "id": "wp-176773",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/06/wp-17507083017301163364208582833328-682x1024.jpg",
+          "number": 14,
+          "detail": false
+        },
+        {
+          "id": "wp-176774",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/06/wp-17507083015243549166862004262287-683x1024.jpg",
+          "number": 15,
+          "detail": false
+        },
+        {
+          "id": "wp-176775",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/06/wp-17507083020196278984629582858802-682x1024.jpg",
+          "number": 16,
+          "detail": false
+        },
+        {
+          "id": "wp-176776",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/06/wp-17507083024322052752667847329789-682x1024.jpg",
+          "number": 17,
+          "detail": false
+        },
+        {
+          "id": "wp-176778",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/06/wp-17507083029605051725568035601479-683x1024.jpg",
+          "number": 19,
+          "detail": false
+        },
+        {
+          "id": "wp-176779",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/06/wp-17507083027465934835771406294599-682x1024.jpg",
+          "number": 20,
+          "detail": false
+        },
+        {
+          "id": "wp-176780",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/06/wp-17507083031753354341141602418266-682x1024.jpg",
+          "number": 21,
+          "detail": false
+        },
+        {
+          "id": "wp-176781",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/06/wp-1750708303652196537589499309288-683x1024.jpg",
+          "number": 22,
+          "detail": false
+        },
+        {
+          "id": "wp-176783",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/06/wp-17507083039738460661550265497514-682x1024.jpg",
+          "number": 24,
+          "detail": false
+        },
+        {
+          "id": "wp-176784",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/06/wp-17507083044074857369146929855826-682x1024.jpg",
+          "number": 25,
+          "detail": false
+        },
+        {
+          "id": "wp-176785",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/06/wp-1750708304663898922247748397166-682x1024.jpg",
+          "number": 26,
+          "detail": false
+        },
+        {
+          "id": "wp-176788",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/06/wp-17507083662535625939486267422147-683x1024.jpg",
+          "number": 27,
+          "detail": false
+        },
+        {
+          "id": "wp-176790",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/06/wp-1750708365929883645158185405930-683x1024.jpg",
+          "number": 29,
+          "detail": false
+        },
+        {
+          "id": "wp-176791",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2025/06/wp-17507083666741056864787849761644-682x1024.jpg",
+          "number": 30,
+          "detail": false
+        }
+      ]
+    },
+    "paul-smith-ss2027": {
+      "source": "https://jtdapperfashionweek.com/2026/06/21/paul-smith-spring-summer-2027-at-milan-fashion-week/",
+      "photos": [
+        {
+          "id": "wp-220176",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-1782003464592772674176797617150-682x1024.jpg",
+          "number": 1,
+          "detail": false
+        },
+        {
+          "id": "wp-220177",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17820034647217847015417101457135-682x1024.jpg",
+          "number": 2,
+          "detail": false
+        },
+        {
+          "id": "wp-220178",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-1782003464820975537068601550281-682x1024.jpg",
+          "number": 4,
+          "detail": false
+        },
+        {
+          "id": "wp-220179",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17820034651226146191579168426599-682x1024.jpg",
+          "number": 5,
+          "detail": false
+        },
+        {
+          "id": "wp-220183",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17820034655516671568559818120013-682x1024.jpg",
+          "number": 6,
+          "detail": false
+        },
+        {
+          "id": "wp-220185",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17820034658735506946249890361364-683x1024.jpg",
+          "number": 8,
+          "detail": false
+        },
+        {
+          "id": "wp-220186",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17820034654423157782803659072222-682x1024.jpg",
+          "number": 9,
+          "detail": false
+        },
+        {
+          "id": "wp-220187",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17820034660816432582591373070655-682x1024.jpg",
+          "number": 10,
+          "detail": false
+        },
+        {
+          "id": "wp-220188",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17820034657646142322290008554710-682x1024.jpg",
+          "number": 11,
+          "detail": false
+        },
+        {
+          "id": "wp-220190",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17820034659804859250124804149366-682x1024.jpg",
+          "number": 13,
+          "detail": false
+        },
+        {
+          "id": "wp-220191",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17820034661912306387683550021259-683x1024.jpg",
+          "number": 14,
+          "detail": false
+        },
+        {
+          "id": "wp-220180",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17820034653456902226073472500940-682x1024.jpg",
+          "number": 15,
+          "detail": false
+        },
+        {
+          "id": "wp-220182",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17820034649173173641341433802453-682x1024.jpg",
+          "number": 17,
+          "detail": false
+        },
+        {
+          "id": "wp-220199",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-1782003467322279360033902854074-682x1024.jpg",
+          "number": 18,
+          "detail": false
+        },
+        {
+          "id": "wp-220200",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-1782003467224386231036082800577-683x1024.jpg",
+          "number": 19,
+          "detail": false
+        },
+        {
+          "id": "wp-220202",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17820034675378859108594836371352-683x1024.jpg",
+          "number": 21,
+          "detail": false
+        },
+        {
+          "id": "wp-220203",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17820034674365809031857561792047-682x1024.jpg",
+          "number": 22,
+          "detail": false
+        },
+        {
+          "id": "wp-220204",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17820034676501311960688905966806-682x1024.jpg",
+          "number": 23,
+          "detail": false
+        },
+        {
+          "id": "wp-220192",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17820034665054850334453571559556-682x1024.jpg",
+          "number": 24,
+          "detail": false
+        },
+        {
+          "id": "wp-220194",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17820034668221939629980242794296-682x1024.jpg",
+          "number": 26,
+          "detail": false
+        },
+        {
+          "id": "wp-220195",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17820034669213494576204493089676-682x1024.jpg",
+          "number": 27,
+          "detail": false
+        },
+        {
+          "id": "wp-220196",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17820034671244205103357331599245-682x1024.jpg",
+          "number": 28,
+          "detail": false
+        },
+        {
+          "id": "wp-220198",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17820034666117250876090179331188-682x1024.jpg",
+          "number": 30,
+          "detail": false
+        },
+        {
+          "id": "wp-220205",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17820034677471312624074945187601-683x1024.jpg",
+          "number": 31,
+          "detail": false
+        }
+      ]
+    },
+    "giorgio-armani-ss2027": {
+      "source": "https://jtdapperfashionweek.com/2026/06/23/giorgio-armani-spring-summer-2027-at-milan-fashion-week/",
+      "photos": [
+        {
+          "id": "wp-221120",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17821875814266277754322983917690-682x1024.jpg",
+          "number": 1,
+          "detail": false
+        },
+        {
+          "id": "wp-221138",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17821875848863529548807551301071-682x1024.jpg",
+          "number": 15,
+          "detail": false
+        },
+        {
+          "id": "wp-221134",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17821875836472655777566136378539-682x1024.jpg",
+          "number": 21,
+          "detail": false
+        },
+        {
+          "id": "wp-221157",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17821875859196448263736881852716-682x1024.jpg",
+          "number": 28,
+          "detail": false
+        },
+        {
+          "id": "wp-221160",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17821875869419147876911030832949-682x1024.jpg",
+          "number": 42,
+          "detail": false
+        },
+        {
+          "id": "wp-221175",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17821876110484056974221726094445-682x1024.jpg",
+          "number": 56,
+          "detail": false
+        },
+        {
+          "id": "wp-221187",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17821876135303215563019108634585-682x1024.jpg",
+          "number": 62,
+          "detail": false
+        },
+        {
+          "id": "wp-221183",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17821876125988590249240860779830-682x1024.jpg",
+          "number": 69,
+          "detail": false
+        },
+        {
+          "id": "wp-221195",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17821876142284498166066972252952-682x1024.jpg",
+          "number": 76,
+          "detail": false
+        },
+        {
+          "id": "wp-221214",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17821876163352622421786503861942-683x1024.jpg",
+          "number": 90,
+          "detail": false
+        },
+        {
+          "id": "wp-221202",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17821876140003786465028286419920-683x1024.jpg",
+          "number": 97,
+          "detail": false
+        },
+        {
+          "id": "wp-221231",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17821876423931725401864407175624-682x1024.jpg",
+          "number": 110,
+          "detail": false
+        },
+        {
+          "id": "wp-221240",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17821876432246419533719930261868-682x1024.jpg",
+          "number": 117,
+          "detail": false
+        },
+        {
+          "id": "wp-221235",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17821876427553000315762370330324-682x1024.jpg",
+          "number": 124,
+          "detail": false
+        },
+        {
+          "id": "wp-221249",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17821876443991147242956689495509-682x1024.jpg",
+          "number": 131,
+          "detail": false
+        },
+        {
+          "id": "wp-221260",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-1782187647592509068265472305007-682x1024.jpg",
+          "number": 138,
+          "detail": false
+        },
+        {
+          "id": "wp-221270",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17821876466304842841375277647649-682x1024.jpg",
+          "number": 144,
+          "detail": false
+        },
+        {
+          "id": "wp-221273",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17821876471092857646433158613404-682x1024.jpg",
+          "number": 151,
+          "detail": false
+        }
+      ]
+    },
+    "brunello-cucinelli-fw2026": {
+      "source": "https://jtdapperfashionweek.com/2026/01/16/brunello-cucinelli-men-fall-winter-2026-at-milan-mens-fashion-week/",
+      "photos": [
+        {
+          "id": "wp-199279",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17685615996496910756697131075897-682x1024.jpg",
+          "number": 1,
+          "detail": false
+        },
+        {
+          "id": "wp-199282",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17685615998844864008618228169135-683x1024.jpg",
+          "number": 3,
+          "detail": false
+        },
+        {
+          "id": "wp-199281",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17685616001002064512507324522283-683x1024.jpg",
+          "number": 5,
+          "detail": false
+        },
+        {
+          "id": "wp-199285",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17685616009562930386415346032258-683x1024.jpg",
+          "number": 7,
+          "detail": false
+        },
+        {
+          "id": "wp-199286",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17685616011742858832558313562860-682x1024.jpg",
+          "number": 8,
+          "detail": false
+        },
+        {
+          "id": "wp-199288",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-176856160159821074762339545120-683x1024.jpg",
+          "number": 10,
+          "detail": false
+        },
+        {
+          "id": "wp-199290",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17685616020242351086455587550940-683x1024.jpg",
+          "number": 12,
+          "detail": false
+        },
+        {
+          "id": "wp-199292",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-1768561602454147445427955859409-683x1024.jpg",
+          "number": 14,
+          "detail": false
+        },
+        {
+          "id": "wp-199294",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17685616028711384249508187464564-683x1024.jpg",
+          "number": 16,
+          "detail": false
+        },
+        {
+          "id": "wp-199296",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17685616033066588565309185720482-683x1024.jpg",
+          "number": 18,
+          "detail": false
+        },
+        {
+          "id": "wp-199297",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17685616035198076349567662033747-683x1024.jpg",
+          "number": 20,
+          "detail": false
+        },
+        {
+          "id": "wp-199300",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17685616041684921685912393810399-683x1024.jpg",
+          "number": 22,
+          "detail": false
+        },
+        {
+          "id": "wp-199301",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17685616043834381511835652558202-682x1024.jpg",
+          "number": 23,
+          "detail": false
+        },
+        {
+          "id": "wp-199304",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17685616050718682414081209367566-683x1024.jpg",
+          "number": 25,
+          "detail": false
+        },
+        {
+          "id": "wp-199305",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17685616053203922483659190298250-683x1024.jpg",
+          "number": 27,
+          "detail": false
+        },
+        {
+          "id": "wp-199307",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17685616998325800004004726892063-682x1024.jpg",
+          "number": 29,
+          "detail": false
+        },
+        {
+          "id": "wp-199309",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17685617002885741694022679494435-682x1024.jpg",
+          "number": 31,
+          "detail": false
+        },
+        {
+          "id": "wp-199311",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17685617007148229402676077353081-683x1024.jpg",
+          "number": 33,
+          "detail": false
+        },
+        {
+          "id": "wp-199313",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-1768561701138787919480130833105-683x1024.jpg",
+          "number": 35,
+          "detail": false
+        },
+        {
+          "id": "wp-199315",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17685617015721102516570242775341-682x1024.jpg",
+          "number": 37,
+          "detail": false
+        },
+        {
+          "id": "wp-199316",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17685617017795200121973750240921-682x1024.jpg",
+          "number": 38,
+          "detail": false
+        },
+        {
+          "id": "wp-199318",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17685617022068085879285728284968-682x1024.jpg",
+          "number": 40,
+          "detail": false
+        },
+        {
+          "id": "wp-199320",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17685617026143106047484894351759-683x1024.jpg",
+          "number": 42,
+          "detail": false
+        },
+        {
+          "id": "wp-199322",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17685617030391574102459768273180-683x1024.jpg",
+          "number": 44,
+          "detail": false
+        }
+      ]
+    },
+    "brunello-cucinelli-ss2027": {
+      "source": "https://jtdapperfashionweek.com/2026/06/20/brunello-cucinelli-spring-summer-2027-at-milan-fashion-week/",
+      "photos": [
+        {
+          "id": "wp-219894",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17819211657127518674623012644435-683x1024.jpg",
+          "number": 1,
+          "detail": false
+        },
+        {
+          "id": "wp-219896",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17819211667762511649812663596284-682x1024.jpg",
+          "number": 3,
+          "detail": false
+        },
+        {
+          "id": "wp-219898",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17819211666236605624788957720025-682x1024.jpg",
+          "number": 5,
+          "detail": false
+        },
+        {
+          "id": "wp-219900",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17819211674922183259949533534096-682x1024.jpg",
+          "number": 7,
+          "detail": false
+        },
+        {
+          "id": "wp-219902",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-1781921168086239147168745134894-682x1024.jpg",
+          "number": 9,
+          "detail": false
+        },
+        {
+          "id": "wp-219910",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-1781921170142170651467028515057-682x1024.jpg",
+          "number": 11,
+          "detail": false
+        },
+        {
+          "id": "wp-219911",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-1781921170721498573650920699904-682x1024.jpg",
+          "number": 12,
+          "detail": false
+        },
+        {
+          "id": "wp-219913",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17819211669138341203207904399073-682x1024.jpg",
+          "number": 14,
+          "detail": false
+        },
+        {
+          "id": "wp-219903",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17819211683886048363894618539129-683x1024.jpg",
+          "number": 16,
+          "detail": false
+        },
+        {
+          "id": "wp-219905",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17819211663277015524852026121070-682x1024.jpg",
+          "number": 18,
+          "detail": false
+        },
+        {
+          "id": "wp-219907",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17819211691142969855519696731079-683x1024.jpg",
+          "number": 20,
+          "detail": false
+        },
+        {
+          "id": "wp-219925",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17819211705808407835866009499219-682x1024.jpg",
+          "number": 22,
+          "detail": false
+        },
+        {
+          "id": "wp-219927",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17819211682404274524237465178351-683x1024.jpg",
+          "number": 24,
+          "detail": false
+        },
+        {
+          "id": "wp-219929",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17819211692584379724335860872664-682x1024.jpg",
+          "number": 26,
+          "detail": false
+        },
+        {
+          "id": "wp-219915",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17819211673578779894237188644347-682x1024.jpg",
+          "number": 28,
+          "detail": false
+        },
+        {
+          "id": "wp-219916",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17819211711582927558327729340154-682x1024.jpg",
+          "number": 30,
+          "detail": false
+        },
+        {
+          "id": "wp-219917",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17819211719167833273857817427909-682x1024.jpg",
+          "number": 32,
+          "detail": false
+        },
+        {
+          "id": "wp-219918",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17819211720786475546374495729881-682x1024.jpg",
+          "number": 34,
+          "detail": false
+        },
+        {
+          "id": "wp-219919",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17819211672132767025827851085083-682x1024.jpg",
+          "number": 35,
+          "detail": false
+        },
+        {
+          "id": "wp-219921",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17819211661703038594758498224760-682x1024.jpg",
+          "number": 37,
+          "detail": false
+        },
+        {
+          "id": "wp-219923",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17819211686861953043777482216478-682x1024.jpg",
+          "number": 39,
+          "detail": false
+        },
+        {
+          "id": "wp-219934",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17819211714609098143735475581424-682x1024.jpg",
+          "number": 41,
+          "detail": false
+        },
+        {
+          "id": "wp-219936",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-1781921171017465559577749618547-683x1024.jpg",
+          "number": 43,
+          "detail": false
+        },
+        {
+          "id": "wp-219938",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17819211676483428706136079686281-683x1024.jpg",
+          "number": 45,
+          "detail": false
+        }
+      ]
+    },
+    "boss-beckham-fw2026": {
+      "source": "https://jtdapperfashionweek.com/2026/10/18/boss-by-david-beckham-autumn-winter-2026-campaign/",
+      "photos": [
+        {
+          "id": "wp-240875",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/10/FW26_BOSS_BY_BECKHAM_David_Beckham_001_3x2__original-768x512.jpg",
+          "number": 1,
+          "detail": false
+        },
+        {
+          "id": "wp-240878",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/10/FW26_BOSS_BY_BECKHAM_David_Beckham_001_2x3__original-682x1024.jpg",
+          "number": 2,
+          "detail": false
+        },
+        {
+          "id": "wp-240876",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/10/FW26_BOSS_BY_BECKHAM_David_Beckham_002_3x2__original-768x512.jpg",
+          "number": 3,
+          "detail": false
+        },
+        {
+          "id": "wp-240877",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/10/FW26_BOSS_BY_BECKHAM_David_Beckham_002_2x3__original-682x1024.jpg",
+          "number": 4,
+          "detail": false
+        },
+        {
+          "id": "wp-240879",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/10/FW26_BOSS_BY_BECKHAM_David_Beckham_003_2x3__original-682x1024.jpg",
+          "number": 5,
+          "detail": false
+        },
+        {
+          "id": "wp-240880",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/10/FW26_BOSS_BY_BECKHAM_David_Beckham_003_3x2__original-680x455.jpg?crop=1",
+          "number": 6,
+          "detail": false
+        },
+        {
+          "id": "wp-240881",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/10/FW26_BOSS_BY_BECKHAM_David_Beckham_004_3x2__original-768x512.jpg",
+          "number": 7,
+          "detail": false
+        },
+        {
+          "id": "wp-240882",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/10/FW26_BOSS_BY_BECKHAM_David_Beckham_004_2x3__original-683x1024.jpg",
+          "number": 8,
+          "detail": false
+        }
+      ]
+    },
+    "sacai-ss2027": {
+      "source": "https://jtdapperfashionweek.com/2026/06/29/sacai-men-spring-summer-2027-at-paris-fashion-week/",
+      "photos": [
+        {
+          "id": "wp-224371",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17826890642184875978581795189067-683x1024.jpg",
+          "number": 1,
+          "detail": false
+        },
+        {
+          "id": "wp-224372",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17826890652942541564237582309665-683x1024.jpg",
+          "number": 3,
+          "detail": false
+        },
+        {
+          "id": "wp-224374",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17826890646761939873003491596094-683x1024.jpg",
+          "number": 5,
+          "detail": false
+        },
+        {
+          "id": "wp-224375",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17826890648222691255650600832988-682x1024.jpg",
+          "number": 6,
+          "detail": false
+        },
+        {
+          "id": "wp-224378",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17826890645593046036504069915320-683x1024.jpg",
+          "number": 8,
+          "detail": false
+        },
+        {
+          "id": "wp-224388",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17826890651815763477142098825311-683x1024.jpg",
+          "number": 10,
+          "detail": false
+        },
+        {
+          "id": "wp-224390",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17826890656526790047833732272851-682x1024.jpg",
+          "number": 12,
+          "detail": false
+        },
+        {
+          "id": "wp-224391",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17826890659973919717044309492723-683x1024.jpg",
+          "number": 13,
+          "detail": false
+        },
+        {
+          "id": "wp-224380",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17826890655358695872021671961940-682x1024.jpg",
+          "number": 15,
+          "detail": false
+        },
+        {
+          "id": "wp-224382",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17826890662472076361155764944804-682x1024.jpg",
+          "number": 17,
+          "detail": false
+        },
+        {
+          "id": "wp-224384",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17826890657635957967612025269877-682x1024.jpg",
+          "number": 19,
+          "detail": false
+        },
+        {
+          "id": "wp-224386",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17826890661163818424099123698935-682x1024.jpg",
+          "number": 21,
+          "detail": false
+        },
+        {
+          "id": "wp-224403",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17826890684526052385477406302231-682x1024.jpg",
+          "number": 22,
+          "detail": false
+        },
+        {
+          "id": "wp-224405",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17826890672839166490335541642341-682x1024.jpg",
+          "number": 24,
+          "detail": false
+        },
+        {
+          "id": "wp-224407",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17826890673945736041328917647711-683x1024.jpg",
+          "number": 26,
+          "detail": false
+        },
+        {
+          "id": "wp-224408",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17826890685736895359465497371598-682x1024.jpg",
+          "number": 28,
+          "detail": false
+        },
+        {
+          "id": "wp-224409",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17826890675178585723905143395479-683x1024.jpg",
+          "number": 30,
+          "detail": false
+        },
+        {
+          "id": "wp-224394",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-1782689067150475723636876035128-683x1024.jpg",
+          "number": 31,
+          "detail": false
+        },
+        {
+          "id": "wp-224395",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17826890666791196766279151889051-683x1024.jpg",
+          "number": 33,
+          "detail": false
+        },
+        {
+          "id": "wp-224396",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17826890680944344969550201547231-683x1024.jpg",
+          "number": 35,
+          "detail": false
+        },
+        {
+          "id": "wp-224397",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-1782689066574578122299247147449-683x1024.jpg",
+          "number": 37,
+          "detail": false
+        },
+        {
+          "id": "wp-224398",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17826890679717880969985171361808-682x1024.jpg",
+          "number": 38,
+          "detail": false
+        },
+        {
+          "id": "wp-224400",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17826890686771722195063274953529-682x1024.jpg",
+          "number": 40,
+          "detail": false
+        },
+        {
+          "id": "wp-224402",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/06/wp-17826890682125629758527448025430-682x1024.jpg",
+          "number": 42,
+          "detail": false
+        }
+      ]
+    },
+    "kiko-kostadinov-fw2026": {
+      "source": "https://jtdapperfashionweek.com/2026/01/27/kiko-kostadinov-men-fall-winter-2026-at-paris-mens-fashion-week/",
+      "photos": [
+        {
+          "id": "wp-202590",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17694895957361189666459943530565-683x1024.jpg",
+          "number": 1,
+          "detail": false
+        },
+        {
+          "id": "wp-202592",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17694895954518042817301877075051-683x1024.jpg",
+          "number": 3,
+          "detail": false
+        },
+        {
+          "id": "wp-202593",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17694895956435102214584435401799-682x1024.jpg",
+          "number": 4,
+          "detail": false
+        },
+        {
+          "id": "wp-202595",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17694895958448518433359566579684-683x1024.jpg",
+          "number": 6,
+          "detail": false
+        },
+        {
+          "id": "wp-202596",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17694895960306999150883243603772-683x1024.jpg",
+          "number": 7,
+          "detail": false
+        },
+        {
+          "id": "wp-202598",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17694895961288131292813507524848-683x1024.jpg",
+          "number": 9,
+          "detail": false
+        },
+        {
+          "id": "wp-202599",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17694895959382270496256706938417-683x1024.jpg",
+          "number": 10,
+          "detail": false
+        },
+        {
+          "id": "wp-202600",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17694895963295106482762939703632-683x1024.jpg",
+          "number": 12,
+          "detail": false
+        },
+        {
+          "id": "wp-202601",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17694895964223119840073667167156-683x1024.jpg",
+          "number": 13,
+          "detail": false
+        },
+        {
+          "id": "wp-202603",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17694895966283380269614287595436-683x1024.jpg",
+          "number": 15,
+          "detail": false
+        },
+        {
+          "id": "wp-202605",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-1769489596829540537461408732747-683x1024.jpg",
+          "number": 16,
+          "detail": false
+        },
+        {
+          "id": "wp-202607",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17694895969267002600146089906729-682x1024.jpg",
+          "number": 18,
+          "detail": false
+        },
+        {
+          "id": "wp-202608",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17694895971216145003666626516225-683x1024.jpg",
+          "number": 19,
+          "detail": false
+        },
+        {
+          "id": "wp-202610",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17694895973084077343748037738129-682x1024.jpg",
+          "number": 21,
+          "detail": false
+        },
+        {
+          "id": "wp-202611",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17694895974074542121684913194002-683x1024.jpg",
+          "number": 22,
+          "detail": false
+        },
+        {
+          "id": "wp-202613",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17694895975088439006496780992472-683x1024.jpg",
+          "number": 24,
+          "detail": false
+        },
+        {
+          "id": "wp-202614",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17694895977012983059373091641250-683x1024.jpg",
+          "number": 25,
+          "detail": false
+        },
+        {
+          "id": "wp-202616",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17694895980904732381826744631109-683x1024.jpg",
+          "number": 27,
+          "detail": false
+        },
+        {
+          "id": "wp-202617",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17694895978901661022922660705373-683x1024.jpg",
+          "number": 28,
+          "detail": false
+        },
+        {
+          "id": "wp-202619",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17694895981831883744410369399300-682x1024.jpg",
+          "number": 30,
+          "detail": false
+        },
+        {
+          "id": "wp-202620",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17694895983815654317134086547558-683x1024.jpg",
+          "number": 31,
+          "detail": false
+        },
+        {
+          "id": "wp-202622",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17694895984844343778994882404841-682x1024.jpg",
+          "number": 33,
+          "detail": false
+        },
+        {
+          "id": "wp-202623",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17694895985795620863697426379844-682x1024.jpg",
+          "number": 34,
+          "detail": false
+        },
+        {
+          "id": "wp-202625",
+          "url": "https://jtdapperfashionweek.com/wp-content/uploads/2026/01/wp-17694895987682403588223668775249-682x1024.jpg",
+          "number": 36,
+          "detail": false
+        }
+      ]
+    },
+    "zara-man-archive-fw2026": {
+      "source": "https://visie.io/project/zara-man-archive-aw26-by-sonia-szostak-2026",
+      "photos": [
+        {
+          "id": "visie-797046",
+          "url": "https://cdn.visie.io/public/project/69851/image/zara-zara-man-archive-aw26-by-sonia-szostak-2026-797046_medium.webp",
+          "number": 1,
+          "detail": false
+        },
+        {
+          "id": "visie-797049",
+          "url": "https://cdn.visie.io/public/project/69851/image/zara-zara-man-archive-aw26-by-sonia-szostak-2026-797049_medium.webp",
+          "number": 2,
+          "detail": false
+        },
+        {
+          "id": "visie-797054",
+          "url": "https://cdn.visie.io/public/project/69851/image/zara-zara-man-archive-aw26-by-sonia-szostak-2026-797054_medium.webp",
+          "number": 3,
+          "detail": false
+        },
+        {
+          "id": "visie-797075",
+          "url": "https://cdn.visie.io/public/project/69851/image/zara-zara-man-archive-aw26-by-sonia-szostak-2026-797075_medium.webp",
+          "number": 4,
+          "detail": false
+        },
+        {
+          "id": "visie-797078",
+          "url": "https://cdn.visie.io/public/project/69851/image/zara-zara-man-archive-aw26-by-sonia-szostak-2026-797078_medium.webp",
+          "number": 5,
+          "detail": false
+        },
+        {
+          "id": "visie-797083",
+          "url": "https://cdn.visie.io/public/project/69851/image/zara-zara-man-archive-aw26-by-sonia-szostak-2026-797083_medium.webp",
+          "number": 6,
+          "detail": false
+        },
+        {
+          "id": "visie-797090",
+          "url": "https://cdn.visie.io/public/project/69851/image/zara-zara-man-archive-aw26-by-sonia-szostak-2026-797090_medium.webp",
+          "number": 7,
+          "detail": false
+        },
+        {
+          "id": "visie-797094",
+          "url": "https://cdn.visie.io/public/project/69851/image/zara-zara-man-archive-aw26-by-sonia-szostak-2026-797094_medium.webp",
+          "number": 8,
+          "detail": false
+        },
+        {
+          "id": "visie-797098",
+          "url": "https://cdn.visie.io/public/project/69851/image/zara-zara-man-archive-aw26-by-sonia-szostak-2026-797098_medium.webp",
+          "number": 9,
+          "detail": false
+        },
+        {
+          "id": "visie-797103",
+          "url": "https://cdn.visie.io/public/project/69851/image/zara-zara-man-archive-aw26-by-sonia-szostak-2026-797103_medium.webp",
+          "number": 10,
+          "detail": false
+        },
+        {
+          "id": "visie-797113",
+          "url": "https://cdn.visie.io/public/project/69851/image/zara-zara-man-archive-aw26-by-sonia-szostak-2026-797113_medium.webp",
+          "number": 11,
+          "detail": false
+        }
+      ]
+    },
+    "zara-man-ss2025": {
+      "source": "https://visie.io/project/zara-zara-man-ss25-2025",
+      "photos": [
+        {
+          "id": "visie-320938",
+          "url": "https://cdn.visie.io/public/project/5074/image/zara-zara-man-ss25-2025-320938_medium.webp",
+          "number": 1,
+          "detail": false
+        },
+        {
+          "id": "visie-320948",
+          "url": "https://cdn.visie.io/public/project/5074/image/zara-zara-man-ss25-2025-320948_medium.webp",
+          "number": 2,
+          "detail": false
+        },
+        {
+          "id": "visie-320953",
+          "url": "https://cdn.visie.io/public/project/5074/image/zara-zara-man-ss25-2025-320953_medium.webp",
+          "number": 3,
+          "detail": false
+        },
+        {
+          "id": "visie-320960",
+          "url": "https://cdn.visie.io/public/project/5074/image/zara-zara-man-ss25-2025-320960_medium.webp",
+          "number": 4,
+          "detail": false
+        },
+        {
+          "id": "visie-320966",
+          "url": "https://cdn.visie.io/public/project/5074/image/zara-zara-man-ss25-2025-320966_medium.webp",
+          "number": 5,
+          "detail": false
+        },
+        {
+          "id": "visie-320974",
+          "url": "https://cdn.visie.io/public/project/5074/image/zara-zara-man-ss25-2025-320974_medium.webp",
+          "number": 6,
+          "detail": false
+        },
+        {
+          "id": "visie-320981",
+          "url": "https://cdn.visie.io/public/project/5074/image/zara-zara-man-ss25-2025-320981_medium.webp",
+          "number": 7,
+          "detail": false
+        },
+        {
+          "id": "visie-320983",
+          "url": "https://cdn.visie.io/public/project/5074/image/zara-zara-man-ss25-2025-320983_medium.webp",
+          "number": 8,
+          "detail": false
+        },
+        {
+          "id": "visie-320985",
+          "url": "https://cdn.visie.io/public/project/5074/image/zara-zara-man-ss25-2025-320985_medium.webp",
+          "number": 9,
+          "detail": false
+        },
+        {
+          "id": "visie-320989",
+          "url": "https://cdn.visie.io/public/project/5074/image/zara-zara-man-ss25-2025-320989_medium.webp",
+          "number": 10,
+          "detail": false
+        },
+        {
+          "id": "visie-320991",
+          "url": "https://cdn.visie.io/public/project/5074/image/zara-zara-man-ss25-2025-320991_medium.webp",
+          "number": 11,
+          "detail": false
+        },
+        {
+          "id": "visie-320993",
+          "url": "https://cdn.visie.io/public/project/5074/image/zara-zara-man-ss25-2025-320993_medium.webp",
+          "number": 12,
+          "detail": false
+        },
+        {
+          "id": "visie-320995",
+          "url": "https://cdn.visie.io/public/project/5074/image/zara-zara-man-ss25-2025-320995_medium.webp",
+          "number": 13,
+          "detail": false
+        }
+      ]
+    },
+    "zara-studio-fw2025": {
+      "source": "https://visie.io/project/zara-zara-studio-collection-fw-2025-campaign-2025",
+      "photos": [
+        {
+          "id": "visie-486503",
+          "url": "https://cdn.visie.io/public/project/30057/image/zara-zara-studio-collection-fw-2025-campaign-2025-486503_medium.webp",
+          "number": 7,
+          "detail": false
+        },
+        {
+          "id": "visie-486504",
+          "url": "https://cdn.visie.io/public/project/30057/image/zara-zara-studio-collection-fw-2025-campaign-2025-486504_medium.webp",
+          "number": 8,
+          "detail": false
+        },
+        {
+          "id": "visie-486505",
+          "url": "https://cdn.visie.io/public/project/30057/image/zara-zara-studio-collection-fw-2025-campaign-2025-486505_medium.webp",
+          "number": 9,
+          "detail": false
+        }
+      ]
+    },
+    "zara-evening-fw2026": {
+      "source": "https://visie.io/project/zara-evening-collection-2026",
+      "photos": [
+        {
+          "id": "visie-796952",
+          "url": "https://cdn.visie.io/public/project/69841/image/zara-zara-evening-collection-2026-796952_medium.webp",
+          "number": 1,
+          "detail": false
+        },
+        {
+          "id": "visie-796975",
+          "url": "https://cdn.visie.io/public/project/69841/image/zara-zara-evening-collection-2026-796975_medium.webp",
+          "number": 4,
+          "detail": false
+        },
+        {
+          "id": "visie-796977",
+          "url": "https://cdn.visie.io/public/project/69841/image/zara-zara-evening-collection-2026-796977_medium.webp",
+          "number": 5,
+          "detail": false
+        },
+        {
+          "id": "visie-796985",
+          "url": "https://cdn.visie.io/public/project/69841/image/zara-zara-evening-collection-2026-796985_medium.webp",
+          "number": 6,
+          "detail": false
+        },
+        {
+          "id": "visie-797001",
+          "url": "https://cdn.visie.io/public/project/69841/image/zara-zara-evening-collection-2026-797001_medium.webp",
+          "number": 9,
+          "detail": true
+        },
+        {
+          "id": "visie-797011",
+          "url": "https://cdn.visie.io/public/project/69841/image/zara-zara-evening-collection-2026-797011_medium.webp",
+          "number": 11,
+          "detail": false
+        },
+        {
+          "id": "visie-797019",
+          "url": "https://cdn.visie.io/public/project/69841/image/zara-zara-evening-collection-2026-797019_medium.webp",
+          "number": 12,
+          "detail": false
+        }
+      ]
+    },
+    "zara-aaron-levine-fw2026": {
+      "source": "https://visie.io/project/zara-man-x-aaron-levine-2026",
+      "photos": [
+        {
+          "id": "visie-817343",
+          "url": "https://cdn.visie.io/public/project/71553/image/zara-zara-man-x-aaron-levine-2026-817343_medium.webp",
+          "number": 1,
+          "detail": false
+        },
+        {
+          "id": "visie-817345",
+          "url": "https://cdn.visie.io/public/project/71553/image/zara-zara-man-x-aaron-levine-2026-817345_medium.webp",
+          "number": 3,
+          "detail": false
+        },
+        {
+          "id": "visie-817346",
+          "url": "https://cdn.visie.io/public/project/71553/image/zara-zara-man-x-aaron-levine-2026-817346_medium.webp",
+          "number": 4,
+          "detail": false
+        }
+      ]
+    },
+    "zara-sra-fw2025": {
+      "source": "https://visie.io/project/zara-sr-a-by-samuel-ross-lookbook-2025",
+      "photos": [
+        {
+          "id": "visie-481262",
+          "url": "https://cdn.visie.io/public/project/29635/image/zara-sr-a-by-samuel-ross-lookbook-2025-481262_medium.webp",
+          "number": 1,
+          "detail": true
+        },
+        {
+          "id": "visie-481268",
+          "url": "https://cdn.visie.io/public/project/29635/image/zara-sr-a-by-samuel-ross-lookbook-2025-481268_medium.webp",
+          "number": 2,
+          "detail": false
+        },
+        {
+          "id": "visie-481275",
+          "url": "https://cdn.visie.io/public/project/29635/image/zara-sr-a-by-samuel-ross-lookbook-2025-481275_medium.webp",
+          "number": 3,
+          "detail": false
+        },
+        {
+          "id": "visie-481289",
+          "url": "https://cdn.visie.io/public/project/29635/image/zara-sr-a-by-samuel-ross-lookbook-2025-481289_medium.webp",
+          "number": 4,
+          "detail": false
+        },
+        {
+          "id": "visie-481294",
+          "url": "https://cdn.visie.io/public/project/29635/image/zara-sr-a-by-samuel-ross-lookbook-2025-481294_medium.webp",
+          "number": 5,
+          "detail": false
+        },
+        {
+          "id": "visie-481308",
+          "url": "https://cdn.visie.io/public/project/29635/image/zara-sr-a-by-samuel-ross-lookbook-2025-481308_medium.webp",
+          "number": 6,
+          "detail": false
+        }
+      ]
+    },
+    "massimo-dutti-raw-side-fw2026": {
+      "source": "https://visie.io/project/raw-side-fallwinter-2026-2026",
+      "photos": [
+        {
+          "id": "visie-746094",
+          "url": "https://cdn.visie.io/public/project/65696/image/massimo-dutti-raw-side-fallwinter-2026-2026-746094_medium.webp",
+          "number": 1,
+          "detail": false
+        },
+        {
+          "id": "visie-746096",
+          "url": "https://cdn.visie.io/public/project/65696/image/massimo-dutti-raw-side-fallwinter-2026-2026-746096_medium.webp",
+          "number": 2,
+          "detail": false
+        },
+        {
+          "id": "visie-746098",
+          "url": "https://cdn.visie.io/public/project/65696/image/massimo-dutti-raw-side-fallwinter-2026-2026-746098_medium.webp",
+          "number": 3,
+          "detail": false
+        },
+        {
+          "id": "visie-746101",
+          "url": "https://cdn.visie.io/public/project/65696/image/massimo-dutti-raw-side-fallwinter-2026-2026-746101_medium.webp",
+          "number": 4,
+          "detail": false
+        },
+        {
+          "id": "visie-746103",
+          "url": "https://cdn.visie.io/public/project/65696/image/massimo-dutti-raw-side-fallwinter-2026-2026-746103_medium.webp",
+          "number": 5,
+          "detail": false
+        },
+        {
+          "id": "visie-746105",
+          "url": "https://cdn.visie.io/public/project/65696/image/massimo-dutti-raw-side-fallwinter-2026-2026-746105_medium.webp",
+          "number": 6,
+          "detail": false
+        },
+        {
+          "id": "visie-746107",
+          "url": "https://cdn.visie.io/public/project/65696/image/massimo-dutti-raw-side-fallwinter-2026-2026-746107_medium.webp",
+          "number": 7,
+          "detail": false
+        },
+        {
+          "id": "visie-746109",
+          "url": "https://cdn.visie.io/public/project/65696/image/massimo-dutti-raw-side-fallwinter-2026-2026-746109_medium.webp",
+          "number": 8,
+          "detail": false
+        },
+        {
+          "id": "visie-746115",
+          "url": "https://cdn.visie.io/public/project/65696/image/massimo-dutti-raw-side-fallwinter-2026-2026-746115_medium.webp",
+          "number": 9,
+          "detail": false
+        },
+        {
+          "id": "visie-746116",
+          "url": "https://cdn.visie.io/public/project/65696/image/massimo-dutti-raw-side-fallwinter-2026-2026-746116_medium.webp",
+          "number": 10,
+          "detail": false
+        }
+      ]
+    },
+    "massimo-dutti-the-loft-fw2026": {
+      "source": "https://visie.io/project/the-loft-fw26-inside-the-frame-2026",
+      "photos": [
+        {
+          "id": "visie-749844",
+          "url": "https://cdn.visie.io/public/project/65986/image/massimo-dutti-the-loft-fw26-inside-the-frame-2026-749844_medium.webp",
+          "number": 1,
+          "detail": false
+        },
+        {
+          "id": "visie-749850",
+          "url": "https://cdn.visie.io/public/project/65986/image/massimo-dutti-the-loft-fw26-inside-the-frame-2026-749850_medium.webp",
+          "number": 2,
+          "detail": false
+        },
+        {
+          "id": "visie-749856",
+          "url": "https://cdn.visie.io/public/project/65986/image/massimo-dutti-the-loft-fw26-inside-the-frame-2026-749856_medium.webp",
+          "number": 3,
+          "detail": false
+        },
+        {
+          "id": "visie-749868",
+          "url": "https://cdn.visie.io/public/project/65986/image/massimo-dutti-the-loft-fw26-inside-the-frame-2026-749868_medium.webp",
+          "number": 4,
+          "detail": false
+        },
+        {
+          "id": "visie-749873",
+          "url": "https://cdn.visie.io/public/project/65986/image/massimo-dutti-the-loft-fw26-inside-the-frame-2026-749873_medium.webp",
+          "number": 5,
+          "detail": false
+        },
+        {
+          "id": "visie-749881",
+          "url": "https://cdn.visie.io/public/project/65986/image/massimo-dutti-the-loft-fw26-inside-the-frame-2026-749881_medium.webp",
+          "number": 6,
+          "detail": false
+        },
+        {
+          "id": "visie-749899",
+          "url": "https://cdn.visie.io/public/project/65986/image/massimo-dutti-the-loft-fw26-inside-the-frame-2026-749899_medium.webp",
+          "number": 7,
+          "detail": false
+        },
+        {
+          "id": "visie-749904",
+          "url": "https://cdn.visie.io/public/project/65986/image/massimo-dutti-the-loft-fw26-inside-the-frame-2026-749904_medium.webp",
+          "number": 8,
+          "detail": false
+        },
+        {
+          "id": "visie-749921",
+          "url": "https://cdn.visie.io/public/project/65986/image/massimo-dutti-the-loft-fw26-inside-the-frame-2026-749921_medium.webp",
+          "number": 9,
+          "detail": false
+        },
+        {
+          "id": "visie-749931",
+          "url": "https://cdn.visie.io/public/project/65986/image/massimo-dutti-the-loft-fw26-inside-the-frame-2026-749931_medium.webp",
+          "number": 10,
+          "detail": false
+        },
+        {
+          "id": "visie-749957",
+          "url": "https://cdn.visie.io/public/project/65986/image/massimo-dutti-the-loft-fw26-inside-the-frame-2026-749957_medium.webp",
+          "number": 11,
+          "detail": false
+        },
+        {
+          "id": "visie-749973",
+          "url": "https://cdn.visie.io/public/project/65986/image/massimo-dutti-the-loft-fw26-inside-the-frame-2026-749973_medium.webp",
+          "number": 12,
+          "detail": false
+        },
+        {
+          "id": "visie-749986",
+          "url": "https://cdn.visie.io/public/project/65986/image/massimo-dutti-the-loft-fw26-inside-the-frame-2026-749986_medium.webp",
+          "number": 13,
+          "detail": false
+        }
+      ]
+    },
+    "massimo-dutti-limited-fw2026": {
+      "source": "https://visie.io/project/massimo-dutti-limited-edition-fw-26-2026",
+      "photos": [
+        {
+          "id": "visie-807424",
+          "url": "https://cdn.visie.io/public/project/70616/image/massimo-dutti-massimo-dutti-limited-edition-fw-26-2026-807424_medium.webp",
+          "number": 1,
+          "detail": true
+        },
+        {
+          "id": "visie-807427",
+          "url": "https://cdn.visie.io/public/project/70616/image/massimo-dutti-massimo-dutti-limited-edition-fw-26-2026-807427_medium.webp",
+          "number": 2,
+          "detail": false
+        },
+        {
+          "id": "visie-807429",
+          "url": "https://cdn.visie.io/public/project/70616/image/massimo-dutti-massimo-dutti-limited-edition-fw-26-2026-807429_medium.webp",
+          "number": 3,
+          "detail": false
+        },
+        {
+          "id": "visie-807430",
+          "url": "https://cdn.visie.io/public/project/70616/image/massimo-dutti-massimo-dutti-limited-edition-fw-26-2026-807430_medium.webp",
+          "number": 4,
+          "detail": false
+        },
+        {
+          "id": "visie-807434",
+          "url": "https://cdn.visie.io/public/project/70616/image/massimo-dutti-massimo-dutti-limited-edition-fw-26-2026-807434_medium.webp",
+          "number": 5,
+          "detail": false
+        },
+        {
+          "id": "visie-807435",
+          "url": "https://cdn.visie.io/public/project/70616/image/massimo-dutti-massimo-dutti-limited-edition-fw-26-2026-807435_medium.webp",
+          "number": 6,
+          "detail": false
+        },
+        {
+          "id": "visie-807437",
+          "url": "https://cdn.visie.io/public/project/70616/image/massimo-dutti-massimo-dutti-limited-edition-fw-26-2026-807437_medium.webp",
+          "number": 7,
+          "detail": false
+        },
+        {
+          "id": "visie-807439",
+          "url": "https://cdn.visie.io/public/project/70616/image/massimo-dutti-massimo-dutti-limited-edition-fw-26-2026-807439_medium.webp",
+          "number": 8,
+          "detail": false
+        },
+        {
+          "id": "visie-807441",
+          "url": "https://cdn.visie.io/public/project/70616/image/massimo-dutti-massimo-dutti-limited-edition-fw-26-2026-807441_medium.webp",
+          "number": 9,
+          "detail": false
+        },
+        {
+          "id": "visie-807443",
+          "url": "https://cdn.visie.io/public/project/70616/image/massimo-dutti-massimo-dutti-limited-edition-fw-26-2026-807443_medium.webp",
+          "number": 10,
+          "detail": false
+        },
+        {
+          "id": "visie-807445",
+          "url": "https://cdn.visie.io/public/project/70616/image/massimo-dutti-massimo-dutti-limited-edition-fw-26-2026-807445_medium.webp",
+          "number": 11,
+          "detail": false
+        },
+        {
+          "id": "visie-807447",
+          "url": "https://cdn.visie.io/public/project/70616/image/massimo-dutti-massimo-dutti-limited-edition-fw-26-2026-807447_medium.webp",
+          "number": 12,
+          "detail": false
+        },
+        {
+          "id": "visie-807449",
+          "url": "https://cdn.visie.io/public/project/70616/image/massimo-dutti-massimo-dutti-limited-edition-fw-26-2026-807449_medium.webp",
+          "number": 13,
+          "detail": false
+        },
+        {
+          "id": "visie-807455",
+          "url": "https://cdn.visie.io/public/project/70616/image/massimo-dutti-massimo-dutti-limited-edition-fw-26-2026-807455_medium.webp",
+          "number": 14,
+          "detail": false
+        },
+        {
+          "id": "visie-807457",
+          "url": "https://cdn.visie.io/public/project/70616/image/massimo-dutti-massimo-dutti-limited-edition-fw-26-2026-807457_medium.webp",
+          "number": 15,
+          "detail": false
+        },
+        {
+          "id": "visie-807459",
+          "url": "https://cdn.visie.io/public/project/70616/image/massimo-dutti-massimo-dutti-limited-edition-fw-26-2026-807459_medium.webp",
+          "number": 16,
+          "detail": false
+        },
+        {
+          "id": "visie-807461",
+          "url": "https://cdn.visie.io/public/project/70616/image/massimo-dutti-massimo-dutti-limited-edition-fw-26-2026-807461_medium.webp",
+          "number": 17,
+          "detail": false
+        },
+        {
+          "id": "visie-807474",
+          "url": "https://cdn.visie.io/public/project/70616/image/massimo-dutti-massimo-dutti-limited-edition-fw-26-2026-807474_medium.webp",
+          "number": 18,
+          "detail": false
+        },
+        {
+          "id": "visie-807513",
+          "url": "https://cdn.visie.io/public/project/70616/image/massimo-dutti-massimo-dutti-limited-edition-fw-26-2026-807513_medium.webp",
+          "number": 20,
+          "detail": false
+        }
+      ]
+    },
+    "uniqlo-u-fw2026": {
+      "source": "https://visie.io/project/uniqlo-u-fw-26-campaign-2026",
+      "photos": [
+        {
+          "id": "visie-751071",
+          "url": "https://cdn.visie.io/public/project/66070/image/uniqlo-uniqlo-u-fw-26-campaign-2026-751071_medium.webp",
+          "number": 5,
+          "detail": false
+        },
+        {
+          "id": "visie-751082",
+          "url": "https://cdn.visie.io/public/project/66070/image/uniqlo-uniqlo-u-fw-26-campaign-2026-751082_medium.webp",
+          "number": 7,
+          "detail": false
+        }
+      ]
     }
   }
 };
