@@ -1,6 +1,6 @@
 # 四季男装搭配图集
 
-**[打开在线图集](https://cxy0714.github.io/menswear-gallery/)** · [收藏快照](https://cxy0714.github.io/menswear-gallery/?view=favorites) · [维护者主页](https://cxy0714.github.io/)
+**[打开在线图集](https://cxy0714.github.io/menswear-gallery/)** · [我的收藏](https://cxy0714.github.io/menswear-gallery/?view=my-favorites) · [收藏快照](https://cxy0714.github.io/menswear-gallery/?view=favorites) · [维护者主页](https://cxy0714.github.io/)
 
 把国内外男装秀场、Lookbook 和品牌广告放在同一张照片图墙里。从整套造型到局部细节，都可以按品牌、年份、季节和发布形式翻看。
 
@@ -8,9 +8,11 @@
 
 首页按系列铺开照片。点单张照片可放大和前后翻看，点爱心可收藏照片或整个系列。线上图片来自发布方的嵌入图片或分享预览，系列和大图都附有来源链接。
 
-## 同步收藏
+## 我的收藏
 
-收藏会保存在当前浏览器。需要跨设备同步时，在页头点「Gist 收藏同步」，填入带 `gist` 权限的 GitHub 令牌并登录。图集会在该 GitHub 账号下找到收藏 Gist，首次使用时会创建一个未公开列出的 Gist。
+点爱心即可把照片或系列保存在当前浏览器。点页头的「我的收藏」查看，刷新或重新打开图集后也能找到。
+
+需要跨设备同步时，在「我的收藏」页点「跨设备同步」，填入带 `gist` 权限的 GitHub 令牌并登录。图集会在该 GitHub 账号下找到收藏 Gist，首次使用时会创建一个未公开列出的 Gist。
 
 登录后，当前浏览器会记住令牌，并在打开图集和收藏有改动时自动同步。点「退出同步」会清除当前浏览器里的令牌。换设备时，用同一 GitHub 账号的令牌登录即可。
 

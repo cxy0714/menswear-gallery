@@ -41,7 +41,7 @@ button:not(:disabled), select { cursor: pointer; }
 .hero-photos img + img { border-left: 1px solid #bdc6b8; }
 
 #catalogue { padding-bottom: 64px; }
-.snapshot-view #catalogue { padding-top: clamp(24px, 4vw, 54px); }
+.favorites-view #catalogue { padding-top: clamp(24px, 4vw, 54px); }
 #snapshot-summary { margin-bottom: 3px; }
 .toolbar { display: flex; align-items: end; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
 .toolbar h2 { margin-bottom: 4px; font-size: clamp(1.4rem, 2.3vw, 2rem); line-height: 1.2; }

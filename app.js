@@ -1,7 +1,10 @@
 (() => {
   const catalogue = window.MENSWEAR_CATALOG;
   const { covers, galleries } = window.MENSWEAR_PUBLIC_PHOTOS;
-  const isSnapshot = new URLSearchParams(location.search).get('view') === 'favorites';
+  const view = new URLSearchParams(location.search).get('view');
+  const isSnapshot = view === 'favorites';
+  const isPersonal = view === 'my-favorites';
+  const isFavoritesView = isPersonal || isSnapshot;
   const snapshot = window.MENSWEAR_PUBLIC_FAVORITES;
   const snapshotFavorites = new Set(snapshot?.favorites ?? []);
   const store = new FavoriteStore();
@@ -52,22 +55,30 @@
   }
   element('intro-stats').textContent = `${years.at(-1)}–${years[0]}`;
   element('intro-brands').textContent = `Ralph Lauren · Zegna · STAFFONLY 等 ${brands.length} 个品牌`;
+  if (isFavoritesView) {
+    const title = isPersonal ? '我的收藏' : '收藏快照';
+    const currentLink = element(isPersonal ? 'my-favorites-link' : 'snapshot-link');
+    document.body.classList.add('favorites-view');
+    document.title = `${title} · 四季男装搭配图集`;
+    element('catalogue-title').textContent = title;
+    element('intro').hidden = true;
+    element('private-favorites-filter').hidden = true;
+    currentLink.href = location.pathname;
+    currentLink.textContent = '全部图集';
+    element('gallery-home').href = `${location.pathname}#catalogue`;
+  }
+  if (isPersonal) {
+    element('local-favorites-note').hidden = false;
+    element('open-sync').hidden = false;
+  }
   if (isSnapshot) {
     document.body.classList.add('snapshot-view');
-    document.title = '收藏快照 · 四季男装搭配图集';
-    element('catalogue-title').textContent = '收藏快照';
-    element('intro').hidden = true;
-    element('open-sync').hidden = true;
-    element('private-favorites-filter').hidden = true;
     viewerFavorite.hidden = true;
     const summary = element('snapshot-summary');
     summary.hidden = false;
     summary.textContent = snapshot
       ? `截至 ${snapshot.asOf} · ${snapshotFavorites.size} 项收藏 · 每月更新`
       : '收藏快照暂不可用。';
-    const snapshotLink = element('snapshot-link');
-    snapshotLink.href = './';
-    snapshotLink.textContent = '全部图集';
   }
 
   function tag(name, text, className) {
@@ -116,7 +127,7 @@
     return node;
   }
 
-  if (!isSnapshot) {
+  if (!isFavoritesView) {
     for (const [name, period, number] of [['Ralph Lauren', 'FW2026', 12], ['Zegna', 'FW2026', 5]]) {
       const series = seriesList.find((item) => item.brand === name && item.season === period && item.format === 'Runway');
       const photos = groups.get(series?.id)?.filter((photo) => photo.url) ?? [];
@@ -146,9 +157,9 @@
     const node = favoriteButtons.get(id);
     if (node) refreshFavorite(node, id);
     if (viewer.open) refreshFavorite(viewerFavorite, id, true);
-    if (onlyFavorites.checked && !viewer.open) {
+    if ((isPersonal || onlyFavorites.checked) && !viewer.open) {
       render();
-      onlyFavorites.focus();
+      (isPersonal ? brand : onlyFavorites).focus({ preventScroll: true });
     } else {
       updateCount();
     }
@@ -240,7 +251,7 @@
       if (year.value && !series.season.endsWith(year.value)) continue;
       if (season.value && !series.season.startsWith(season.value)) continue;
       if (format.value && format.value !== series.format) continue;
-      const savedOnly = (isSnapshot || onlyFavorites.checked) && !hasFavorite(seriesKey(series));
+      const savedOnly = (isFavoritesView || onlyFavorites.checked) && !hasFavorite(seriesKey(series));
       const matches = groups.get(series.id).filter((photo) => !savedOnly || hasFavorite(photo.id));
       if (savedOnly && !matches.length) continue;
       const photos = matches.filter((photo) => photo.url);
@@ -248,7 +259,12 @@
       content.append(collection(series, photos));
       visibleSeries += 1;
     }
-    if (!visibleSeries) content.append(tag('p', '当前筛选下没有系列。', 'empty muted'));
+    if (!visibleSeries) {
+      const message = isPersonal && !store.count
+        ? '还没有收藏。回到全部图集，点照片或系列旁的爱心即可收藏。'
+        : '当前筛选下没有系列。';
+      content.append(tag('p', message, 'empty muted'));
+    }
     list.replaceChildren(content);
     element('clear').hidden = !filters.some((filter) => filter.type === 'checkbox' ? filter.checked : filter.value);
     updateCount();
@@ -268,10 +284,10 @@
   }
   viewer.addEventListener('close', () => {
     element('large-photo').removeAttribute('src');
-    if (onlyFavorites.checked || renderAfterViewing) {
+    if (isPersonal || onlyFavorites.checked || renderAfterViewing) {
       renderAfterViewing = false;
       render();
-      if (onlyFavorites.checked) onlyFavorites.focus();
+      if (isPersonal || onlyFavorites.checked) (isPersonal ? brand : onlyFavorites).focus({ preventScroll: true });
     }
   });
   viewer.addEventListener('keydown', (event) => {
